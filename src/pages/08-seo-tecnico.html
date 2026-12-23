@@ -1,0 +1,96 @@
+<!--{"slug":"seo-tecnico","nav":"SEO técnico sin miedo","group":"Construir tu web","h1":"SEO técnico sin miedo: indexación, velocidad y datos estructurados","title":"SEO técnico fácil: indexación, Core Web Vitals y schema","description":"Lo técnico explicado fácil: noindex, robots.txt, sitemap, canonical, redirecciones 301, Core Web Vitals y datos estructurados con ejemplos.","summary":"Indexación, velocidad, redirecciones y datos estructurados, explicados fácil."}-->
+<h1>SEO técnico sin miedo: indexación, velocidad y datos estructurados</h1>
+<p class="lead">El SEO técnico se ocupa de que Google pueda encontrar, leer y guardar tus páginas sin obstáculos. Suena complicado, pero lo esencial cabe en esta página.</p>
+
+<h2>Las 5 herramientas para controlar a Google</h2>
+<div class="tabla-wrap"><table>
+<thead><tr><th>Herramienta</th><th>Qué hace</th><th>Úsala cuando…</th></tr></thead>
+<tbody>
+<tr><td><strong>index</strong> (por defecto)</td><td>Permite que la página aparezca en Google.</td><td>Toda página que quieras posicionar.</td></tr>
+<tr><td><strong>noindex</strong></td><td>Google puede visitar la página pero no la muestra en los resultados.</td><td>Páginas legales, de agradecimiento, etiquetas, resultados de búsqueda interna.</td></tr>
+<tr><td><strong>robots.txt</strong></td><td>Archivo que le dice a Google qué zonas <em>no visitar</em>.</td><td>Zonas que no aportan nada y gastan tiempo de rastreo (filtros infinitos, carritos). Ojo: no sirve para ocultar páginas de los resultados.</td></tr>
+<tr><td><strong>Sitemap XML</strong></td><td>Lista de las páginas importantes de tu web.</td><td>Siempre. Envíalo en Search Console (en WordPress suele ser <code>/sitemap_index.xml</code>).</td></tr>
+<tr><td><strong>Canonical</strong></td><td>Le dice a Google cuál es la versión «oficial» de una página que existe en varias URLs.</td><td>Productos con variantes de color, URLs con parámetros (<code>?utm=</code>, <code>?orden=</code>).</td></tr>
+</tbody></table></div>
+<div class="callout error"><span class="etq">Error común</span>
+<p>Bloquear una página en <code>robots.txt</code> <strong>y</strong> ponerle <code>noindex</code>. Si Google no puede entrar, no puede ver el <code>noindex</code>, y la página puede seguir apareciendo. Para sacar una página de Google usa <code>noindex</code> y deja que la visite.</p></div>
+<p>Una combinación útil es <strong><code>noindex, follow</code></strong>: la página no aparece en Google, pero sus enlaces sí se siguen. Ideal para la página de contacto o la política de privacidad.</p>
+
+<h2>Lo básico que no puede fallar</h2>
+<ul>
+  <li><strong>HTTPS</strong> en toda la web (el candado).</li>
+  <li><strong>Pensado para el móvil:</strong> Google evalúa tu web tal como se ve en un teléfono.</li>
+  <li><strong>Una sola versión de la web:</strong> <code>http</code>, <code>https</code>, con y sin <code>www</code> deben redirigir a la misma.</li>
+  <li><strong>Respuestas rápidas del servidor:</strong> idealmente menos de 1 segundo.</li>
+  <li><strong>Sin páginas huérfanas ni enlaces rotos</strong> dentro de tu web.</li>
+</ul>
+
+<h2>Velocidad: las Core Web Vitals</h2>
+<p>Google mide la experiencia de carga con tres métricas. Puedes verlas gratis en <strong>PageSpeed Insights</strong> o en el informe de Search Console.</p>
+<div class="tabla-wrap"><table>
+<thead><tr><th>Métrica</th><th>Qué mide</th><th>Bueno</th><th>Cómo mejorarla</th></tr></thead>
+<tbody>
+<tr><td><strong>LCP</strong><br><small>Largest Contentful Paint</small></td><td>Cuánto tarda en verse el elemento principal (la foto grande o el título).</td><td class="si">≤ 2,5 s</td><td>Imágenes comprimidas y del tamaño correcto, buen hosting, caché.</td></tr>
+<tr><td><strong>INP</strong><br><small>Interaction to Next Paint</small></td><td>Cuánto tarda la página en reaccionar cuando tocas algo.</td><td class="si">≤ 200 ms</td><td>Menos plugins y scripts de terceros (chats, píxeles, sliders).</td></tr>
+<tr><td><strong>CLS</strong><br><small>Cumulative Layout Shift</small></td><td>Si el contenido «salta» mientras carga.</td><td class="si">≤ 0,1</td><td>Indicar ancho y alto de imágenes y reservar espacio para anuncios.</td></tr>
+</tbody></table></div>
+<div class="callout ejemplo"><span class="etq">Ejemplo</span>
+<p>La portada de Sofía tardaba 5,8 segundos en el móvil (LCP). La causa: una foto de portada de 4 MB tal como salió de la cámara. La redujo a 1600 px de ancho en formato WebP (180 KB) y el LCP bajó a 1,9 segundos.</p></div>
+<p>Objetivo razonable: estar en verde en las tres métricas, o al menos una puntuación de 85 o más en PageSpeed tanto en móvil como en ordenador. No te obsesiones con el 100: la diferencia entre 90 y 100 casi nunca cambia tu posición.</p>
+
+<h2>Redirecciones y errores 404</h2>
+<ul>
+  <li><strong>301 (redirección permanente):</strong> cuando cambias la URL de una página o fusionas dos. Transfiere casi toda la fuerza de la antigua a la nueva.</li>
+  <li><strong>404 (no encontrada):</strong> es normal tener algunos. Solo preocúpate si la página rota recibe enlaces internos (arréglalos) o tenía tráfico o enlaces externos (redirígela con 301 a la más parecida).</li>
+  <li>Revisa los 404 en Search Console cada mes. Si vienen de enlaces basura de otras webs, ignóralos.</li>
+</ul>
+
+<h2>Datos estructurados (schema)</h2>
+<p>Son un código invisible que describe tu contenido a Google en un idioma que entiende perfectamente: «esto es un producto, cuesta 25 €, tiene 4,8 estrellas». A cambio, Google puede mostrar resultados enriquecidos (estrellas, precio, disponibilidad) y entiende mejor tu página, también para sus respuestas con IA.</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Vela de soja Lavanda 200 g",
+  "image": "https://velasdelsur.com/img/vela-soja-lavanda.webp",
+  "brand": { "@type": "Brand", "name": "Velas del Sur" },
+  "offers": {
+    "@type": "Offer",
+    "price": "24.90",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock"
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "37" }
+}
+&lt;/script&gt;</code></pre>
+<div class="tabla-wrap"><table>
+<thead><tr><th>Tipo</th><th>Para qué páginas</th></tr></thead>
+<tbody>
+<tr><td><code>Product</code> + <code>Offer</code></td><td>Fichas de producto en tiendas.</td></tr>
+<tr><td><code>Review</code></td><td>Reseñas de productos (no de tu propio negocio).</td></tr>
+<tr><td><code>Article</code></td><td>Artículos y guías.</td></tr>
+<tr><td><code>LocalBusiness</code></td><td>Negocios con local: dirección, horario, teléfono.</td></tr>
+<tr><td><code>BreadcrumbList</code></td><td>Las migas de pan (Inicio › Categoría › Página).</td></tr>
+<tr><td><code>FAQPage</code></td><td>Preguntas frecuentes. Ayuda a que Google entienda la página, aunque hoy casi nunca muestra el desplegable de preguntas en los resultados.</td></tr>
+</tbody></table></div>
+<div class="callout ojo"><span class="etq">Reglas</span>
+<p>Los datos estructurados deben coincidir con lo que se ve en la página. Inventar estrellas o reseñas puede provocar una acción manual (una penalización). Comprueba tu código con la <strong>Prueba de resultados enriquecidos</strong> de Google.</p></div>
+<p>En WordPress, Yoast y Rank Math generan los datos básicos solos. Las plataformas de tienda (Shopify, Tiendanube) ya incluyen <code>Product</code>.</p>
+
+<h2>Webs grandes: presupuesto de rastreo</h2>
+<p>Google dedica un tiempo limitado a cada web. Si tienes miles de URLs (filtros, ordenaciones, páginas de etiquetas), puede perder tiempo en páginas inútiles y tardar en ver las importantes. Soluciones: <code>noindex</code> para páginas útiles pero sin valor para Google, <code>robots.txt</code> para las que no aportan nada, y un sitemap limpio con solo lo importante. En una web de menos de mil páginas, normalmente no tienes que preocuparte por esto.</p>
+
+<h2>Herramientas gratuitas</h2>
+<ul>
+  <li><strong>Google Search Console:</strong> indexación, errores, rendimiento. Imprescindible (lección <a href="{{base}}search-console/">Medir y mejorar</a>).</li>
+  <li><strong>PageSpeed Insights:</strong> velocidad y Core Web Vitals.</li>
+  <li><strong>Prueba de resultados enriquecidos:</strong> valida tus datos estructurados.</li>
+  <li><strong>Screaming Frog</strong> (gratis hasta 500 URLs): rastrea tu web como lo haría Google y detecta enlaces rotos, títulos duplicados y páginas sin H1.</li>
+</ul>
+
+<h2>Casos de uso</h2>
+<div class="casos">
+  <div class="caso"><div class="avatar">🕯️</div><div><h4>Sofía · tienda</h4><p>Su tienda generaba URLs como <code>/velas?orden=precio&amp;color=azul</code>. Comprueba que la plataforma pone un canonical hacia <code>/velas/</code> y que el sitemap solo incluye categorías y productos.</p></div></div>
+  <div class="caso"><div class="avatar">🐾</div><div><h4>Ana · veterinaria</h4><p>Añade datos estructurados <code>LocalBusiness</code> con su dirección, horario y teléfono, coherentes con su ficha de Google Business Profile.</p></div></div>
+  <div class="caso"><div class="avatar">☕</div><div><h4>Martín · afiliados</h4><p>Al pasar sus reseñas a un silo por marcas, cambió 40 URLs. Creó 40 redirecciones 301 (una por página) y no perdió posiciones. Sin ellas, habría tenido 40 errores 404.</p></div></div>
+</div>

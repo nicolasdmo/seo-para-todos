@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search Console: oportunidades y canibalización</title>
+<meta name="description" content="Usa Search Console para encontrar palabras clave de oportunidad, mejorar páginas sin perder posiciones y resolver canibalizaciones con una tabla.">
+<link rel="canonical" href="https://nicolasdmo.github.io/seo-para-todos/search-console/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO para todos">
+<meta property="og:title" content="Search Console: oportunidades y canibalización">
+<meta property="og:description" content="Usa Search Console para encontrar palabras clave de oportunidad, mejorar páginas sin perder posiciones y resolver canibalizaciones con una tabla.">
+<meta property="og:url" content="https://nicolasdmo.github.io/seo-para-todos/search-console/">
+<meta property="og:image" content="https://nicolasdmo.github.io/seo-para-todos/assets/og.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f7b5f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://nicolasdmo.github.io/seo-para-todos/"},{"@type":"ListItem","position":2,"name":"Medir y mejorar","item":"https://nicolasdmo.github.io/seo-para-todos/search-console/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Medir y mejorar con Search Console (y resolver canibalizaciones)","headline":"Medir y mejorar con Search Console (y resolver canibalizaciones)","description":"Usa Search Console para encontrar palabras clave de oportunidad, mejorar páginas sin perder posiciones y resolver canibalizaciones con una tabla.","inLanguage":"es","url":"https://nicolasdmo.github.io/seo-para-todos/search-console/","isPartOf":{"@type":"WebSite","name":"SEO para todos","url":"https://nicolasdmo.github.io/seo-para-todos/"}}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <button class="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú de lecciones"><span></span><span></span><span></span></button>
+  <a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="28" height="28"><span>SEO para todos</span></a>
+  <div class="top-actions">
+    <a class="top-link" href="../checklist/">Checklist</a>
+    <a class="top-link" href="../glosario/">Glosario</a>
+    <button class="theme-btn" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro">◐</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="menu" aria-label="Lecciones"><div class="nav-group"><p class="nav-title">Empezar</p><ul><li><a href="../"><span>Inicio</span></a></li></ul></div><div class="nav-group"><p class="nav-title">Fundamentos</p><ul><li><a href="../intencion-de-busqueda/"><span class="num">01</span><span>Intención de búsqueda</span></a></li><li><a href="../palabras-clave/"><span class="num">02</span><span>Palabras clave</span></a></li><li><a href="../elegir-tema-y-nicho/"><span class="num">03</span><span>Elegir tema y validar</span></a></li></ul></div><div class="nav-group"><p class="nav-title">Construir tu web</p><ul><li><a href="../dominio-hosting-wordpress/"><span class="num">04</span><span>Dominio, hosting y WordPress</span></a></li><li><a href="../arquitectura-web/"><span class="num">05</span><span>Arquitectura y enlazado interno</span></a></li><li><a href="../redaccion-seo/"><span class="num">06</span><span>Redacción y contenido</span></a></li><li><a href="../titulos-y-meta-descripciones/"><span class="num">07</span><span>Títulos que consiguen clics</span></a></li><li><a href="../seo-tecnico/"><span class="num">08</span><span>SEO técnico sin miedo</span></a></li></ul></div><div class="nav-group"><p class="nav-title">Crecer y medir</p><ul><li><a href="../enlaces-link-building/"><span class="num">09</span><span>Enlaces y reputación</span></a></li><li><a href="../monetizacion/"><span class="num">10</span><span>Ganar dinero con tu web</span></a></li><li><a href="../search-console/" aria-current="page"><span class="num">11</span><span>Medir y mejorar</span></a></li><li><a href="../seo-e-ia/"><span class="num">12</span><span>SEO en la era de la IA</span></a></li></ul></div><div class="nav-group"><p class="nav-title">Herramientas</p><ul><li><a href="../checklist/"><span>Checklist SEO</span></a></li><li><a href="../glosario/"><span>Glosario SEO</span></a></li></ul></div></nav>
+  <main id="contenido" class="page">
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a><span>›</span><span>Crecer y medir</span><span>›</span><span aria-current="page">Medir y mejorar</span></nav>
+    <p class="eyebrow">Lección 11 de 12 · 6 min de lectura</p>
+    <article><h1>Medir y mejorar con Search Console (y resolver canibalizaciones)</h1>
+<p class="lead">Publicar es solo la mitad del trabajo. La otra mitad es mirar qué pasa y mejorar. Google Search Console es gratis y te dice exactamente cómo te ve Google.</p>
+
+<h2 id="primeros-pasos">Primeros pasos</h2>
+<ol class="pasos">
+  <li><strong>Da de alta tu web</strong> en <code>search.google.com/search-console</code>. Lo más completo es la propiedad de tipo «Dominio» (se verifica en tu proveedor de dominio). También puedes verificar con Google Analytics o una etiqueta en tu web.</li>
+  <li><strong>Envía tu sitemap</strong> en el menú <em>Sitemaps</em>.</li>
+  <li><strong>Espera unos días</strong> a que empiecen a aparecer datos.</li>
+  <li><strong>Revisa una vez a la semana o cada quince días.</strong> Mirar las posiciones a diario solo genera ansiedad: suben y bajan constantemente.</li>
+</ol>
+
+<h2 id="las-4-metricas-del-informe-de-rendimiento">Las 4 métricas del informe de rendimiento</h2>
+<div class="cards">
+  <div class="card"><div class="big">👁️</div><h4>Impresiones</h4><p>Cuántas veces apareció tu web en los resultados, aunque nadie hiciera clic.</p></div>
+  <div class="card"><div class="big">🖱️</div><h4>Clics</h4><p>Cuántas personas entraron a tu web desde Google.</p></div>
+  <div class="card"><div class="big">%</div><h4>CTR</h4><p>Porcentaje de impresiones que terminaron en clic. Bajo = título poco atractivo o posición lejana.</p></div>
+  <div class="card"><div class="big">#</div><h4>Posición media</h4><p>En qué puesto apareces de media. Del 1 al 10 es la primera página.</p></div>
+</div>
+<p>Activa las cuatro en el gráfico y baja a la tabla. En la pestaña <em>Consultas</em> verás las búsquedas reales; en <em>Páginas</em>, qué URLs las reciben.</p>
+
+<h2 id="donde-estan-las-oportunidades">Dónde están las oportunidades</h2>
+<div class="tabla-wrap"><table>
+<thead><tr><th>Lo que ves</th><th>Qué significa</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><td>Posición 2–5, muchas impresiones, y la búsqueda <strong>no aparece escrita</strong> en tu página</td><td>Google ya te asocia con esa búsqueda sin que la hayas trabajado.</td><td>Añádela con la escalera de abajo.</td></tr>
+<tr><td><strong>Posición 9–12 con clics</strong></td><td>Los «diamantes»: estás al borde de la primera página.</td><td>Pequeñas mejoras pueden darte un gran salto de tráfico.</td></tr>
+<tr><td>Muchas impresiones, CTR muy bajo</td><td>Apareces pero no convences.</td><td>Reescribe el title y la descripción (lección de <a href="../titulos-y-meta-descripciones/">títulos</a>).</td></tr>
+<tr><td>Una búsqueda en posición 50–90 con otra intención</td><td>Tu página no responde a esa búsqueda, pero hay demanda.</td><td>Crea una página nueva y enlázala desde la actual.</td></tr>
+</tbody></table></div>
+
+<h2 id="la-escalera-de-5-peldanos-para-anadir-una-palabra-clave">La escalera de 5 peldaños para añadir una palabra clave</h2>
+<p>Cuando quieras que una página posicione mejor para una búsqueda, introdúcela de menos a más intensidad, <strong>sin borrar el texto que ya funciona</strong> y esperando 1–2 semanas entre cada peldaño para ver el efecto:</p>
+<ol class="pasos">
+  <li><strong>En el <code>alt</code> o la leyenda de una imagen.</strong> El cambio más suave. Ideal para variantes o errores de escritura frecuentes.</li>
+  <li><strong>En una frase natural del texto.</strong></li>
+  <li><strong>En un subtítulo H3.</strong></li>
+  <li><strong>En un subtítulo H2.</strong></li>
+  <li><strong>Como texto de un enlace</strong> desde otra página de tu web hacia esta.</li>
+</ol>
+<div class="callout ojo"><span class="etq">No toques el H1</span>
+<p>El H1 define el tema principal de la página. Cambiarlo para perseguir una búsqueda secundaria puede hacerte perder la principal.</p></div>
+
+<h2 id="canibalizacion-cuando-tus-paginas-compiten-entre-si">Canibalización: cuando tus páginas compiten entre sí</h2>
+<p>Hay canibalización cuando dos páginas de tu web intentan posicionar para la misma búsqueda y Google no sabe cuál mostrar. Resultado: van alternándose y ninguna llega arriba.</p>
+<h3>Cómo detectarla</h3>
+<ul>
+  <li>Busca <code>site:tuweb.com palabra clave</code> y mira si salen varias páginas tuyas muy parecidas.</li>
+  <li>En Search Console, haz clic en una consulta y luego en la pestaña <em>Páginas</em>. Si aparecen dos URLs, hay que analizarlo.</li>
+  <li>Ignora las URLs con <code>#</code> (son anclas de la misma página).</li>
+</ul>
+<h3>Qué hacer: la tabla de decisiones</h3>
+<p>Llama <strong>A</strong> a la página que quieres que posicione y <strong>B</strong> a la que le está quitando protagonismo. Antes de decidir, comprueba si B posiciona bien para <em>otras</em> búsquedas: si es así, ten mucho cuidado al tocarla.</p>
+<div class="tabla-wrap"><table>
+<thead><tr><th>Situación</th><th>Posiciones</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><td>A domina y B está lejos</td><td>A en 3–4, B en 18–70</td><td><strong>Fusionar:</strong> pega el contenido útil de B al final de A y redirige B → A con una 301.</td></tr>
+<tr><td>A ya es la número 1 y B está lejos</td><td>A en 1, B en 60+</td><td><strong>Casi siempre, no tocar nada.</strong> El riesgo de perder el primer puesto no compensa.</td></tr>
+<tr><td>Las dos arriba</td><td>A en 1, B en 2 o 3</td><td><strong>No tocar.</strong> Ocupar dos puestos es una ventaja, no un problema.</td></tr>
+<tr><td>Las dos cerca, sin llegar arriba</td><td>A en 2, B en 3</td><td>Valorar la fusión con cuidado, revisando que tengan la misma intención.</td></tr>
+<tr><td>B domina y A está muy lejos</td><td>B en 1–5, A en 40+</td><td><strong>Aceptar lo que Google decidió:</strong> mejora y monetiza B. No fusiones B dentro de A.</td></tr>
+<tr><td>B domina y A está cerca</td><td>B en 4–5, A en página 2</td><td>Primero mejora A y enlázala desde B. Si no funciona, fusiona B en A poniendo el contenido de B al principio.</td></tr>
+<tr><td>Las dos en primera página</td><td>A y B entre 1 y 10</td><td><strong>No fusionar.</strong> Mejora ambas para ocupar dos puestos arriba.</td></tr>
+</tbody></table></div>
+<details><summary>Cómo fusionar dos páginas paso a paso</summary><div>
+<ol>
+  <li>Copia el contenido de B (desde el editor HTML o de código, para no perder enlaces ni atributos).</li>
+  <li>Pégalo en A, sin el H1 de B, en el lugar que indique la tabla.</li>
+  <li>Traslada imágenes útiles y revisa que no queden frases repetidas.</li>
+  <li>Crea una redirección 301 de la URL de B a la URL de A.</li>
+  <li>Actualiza los enlaces internos que apuntaban a B y revisa los menús.</li>
+  <li>Espera a que Google procese el cambio (1–4 semanas) antes de pulir el texto.</li>
+</ol></div></details>
+
+<h2 id="indexacion-y-errores">Indexación y errores</h2>
+<ul>
+  <li><strong>Inspección de URLs:</strong> pega una URL para ver si está en Google. Si es nueva o la actualizaste, pulsa <em>Solicitar indexación</em> (hay un límite diario; úsalo con las páginas importantes).</li>
+  <li><strong>Páginas sin indexar:</strong> el informe <em>Páginas</em> explica por qué algunas no están en Google. «Rastreada, actualmente sin indexar» suele significar que Google no vio suficiente valor: mejora el contenido o fusiónala.</li>
+  <li><strong>404:</strong> revisa cada mes de dónde vienen. Si es un enlace tuyo, corrígelo; si es spam externo, ignóralo.</li>
+</ul>
+
+<h2 id="google-analytics-4-el-complemento">Google Analytics 4: el complemento</h2>
+<p>Search Console te cuenta lo que pasa <em>antes</em> del clic; Analytics, lo que pasa <em>después</em>. En GA4:</p>
+<ul>
+  <li><strong>Informes → Adquisición → Adquisición de tráfico:</strong> filtra por «Organic Search» para ver cuántas visitas llegan desde buscadores.</li>
+  <li><strong>Páginas de destino:</strong> qué páginas reciben más visitas orgánicas. Compara periodos de 2–3 meses y cuidado con las comparaciones en temporadas distintas.</li>
+  <li><strong>Eventos clave:</strong> marca como clave lo que te importa (clic en «Pedir turno», compra, clic en un enlace de afiliado).</li>
+  <li><strong>Excluye tu propio tráfico</strong> con un filtro de IP interna.</li>
+</ul>
+
+<h2 id="tu-rutina-mensual-en-30-minutos">Tu rutina mensual en 30 minutos</h2>
+<ol class="pasos">
+  <li><strong>Rendimiento:</strong> ¿suben o bajan los clics respecto al mes anterior?</li>
+  <li><strong>Oportunidades:</strong> filtra posición 2–12 y elige 3 páginas para mejorar con la escalera.</li>
+  <li><strong>CTR:</strong> busca las páginas con más impresiones y menos clics y reescribe su título.</li>
+  <li><strong>Canibalización:</strong> revisa tus 5 búsquedas más importantes en la pestaña <em>Páginas</em>.</li>
+  <li><strong>Errores:</strong> 404, páginas sin indexar y Core Web Vitals.</li>
+</ol>
+
+<h2 id="casos-de-uso">Casos de uso</h2>
+<div class="casos">
+  <div class="caso"><div class="avatar">☕</div><div><h4>Martín · afiliados</h4><p>Ve que su página de cafeteras italianas aparece en posición 11 para «cafetera italiana acero inoxidable», algo que no menciona. Primero lo añade en el <code>alt</code> de una foto; dos semanas después, en un H3. Al mes está en posición 6.</p></div></div>
+  <div class="caso"><div class="avatar">🕯️</div><div><h4>Sofía · tienda</h4><p>Descubre que «velas de soja» lo disputan su categoría (posición 14) y un artículo del blog (posición 9). Como el artículo domina y la categoría está cerca, enlaza la categoría desde el artículo con el texto «velas de soja artesanales». En seis semanas la categoría sube a la primera página.</p></div></div>
+  <div class="caso"><div class="avatar">🐾</div><div><h4>Ana · veterinaria</h4><p>Tenía dos páginas: «Castración de gatos» y «Castrar a mi gata: precio». La segunda estaba en posición 45 y la primera en 4. Fusiona la segunda en la primera con una 301 y añade una tabla de precios. Sube a la posición 2.</p></div></div>
+</div></article>
+    <nav class="pager" aria-label="Siguiente y anterior">
+    <a class="prev" href="../monetizacion/"><span>← Anterior</span><strong>Ganar dinero con tu web</strong></a>
+    <a class="next" href="../seo-e-ia/"><span>Siguiente →</span><strong>SEO en la era de la IA</strong></a>
+  </nav>
+  </main>
+  <aside class="toc" aria-label="En esta página"><p class="toc-title">En esta página</p><ul><li><a href="#primeros-pasos">Primeros pasos</a></li><li><a href="#las-4-metricas-del-informe-de-rendimiento">Las 4 métricas del informe de rendimiento</a></li><li><a href="#donde-estan-las-oportunidades">Dónde están las oportunidades</a></li><li><a href="#la-escalera-de-5-peldanos-para-anadir-una-palabra-clave">La escalera de 5 peldaños para añadir una palabra clave</a></li><li><a href="#canibalizacion-cuando-tus-paginas-compiten-entre-si">Canibalización: cuando tus páginas compiten entre sí</a></li><li><a href="#indexacion-y-errores">Indexación y errores</a></li><li><a href="#google-analytics-4-el-complemento">Google Analytics 4: el complemento</a></li><li><a href="#tu-rutina-mensual-en-30-minutos">Tu rutina mensual en 30 minutos</a></li><li><a href="#casos-de-uso">Casos de uso</a></li></ul></aside>
+</div>
+<footer class="foot">
+  <p><strong>SEO para todos</strong> · Guía práctica de SEO en español, con ejemplos y casos reales.</p>
+  <p>Contenido educativo. Los ejemplos y personajes son ficticios. Las reglas de Google cambian: revisa siempre la <a href="https://developers.google.com/search/docs?hl=es" rel="noopener">documentación oficial de Google Search Central</a>.</p>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

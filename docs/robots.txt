@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nicolasdmo.github.io/seo-para-todos/sitemap.xml

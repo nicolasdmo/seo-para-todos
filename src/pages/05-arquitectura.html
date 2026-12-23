@@ -1,0 +1,104 @@
+<!--{"slug":"arquitectura-web","nav":"Arquitectura y enlazado interno","group":"Construir tu web","h1":"Arquitectura web: cómo ordenar tus páginas para Google y para las personas","title":"Arquitectura web SEO: URLs, silos y enlazado interno","description":"Cómo organizar tu web: estructura mínima, silos por categoría, bloques por atributos, URLs planas y enlazado interno. Con diagramas y ejemplos.","summary":"Estructura de páginas, silos, URLs y cómo enlazar entre ellas."}-->
+<h1>Arquitectura web: cómo ordenar tus páginas para Google y para las personas</h1>
+<p class="lead">Una web es como un supermercado: si los productos están bien ordenados por pasillos y carteles, la gente encuentra lo que busca y compra más. A Google le pasa lo mismo.</p>
+
+<h2>Qué es la arquitectura web</h2>
+<p>Es la forma en que organizas tus páginas y cómo se enlazan entre sí. Una buena arquitectura consigue tres cosas:</p>
+<ul>
+  <li>Google <strong>encuentra todas tus páginas</strong> siguiendo los enlaces.</li>
+  <li>Google <strong>entiende cuáles son las más importantes</strong> (las que reciben más enlaces internos).</li>
+  <li>Las personas <strong>llegan a lo que buscan en pocos clics</strong>.</li>
+</ul>
+
+<h2>Páginas y entradas (en WordPress)</h2>
+<p>Para Google, una página y una entrada posicionan exactamente igual. La diferencia es de organización:</p>
+<div class="tabla-wrap"><table>
+<thead><tr><th>Tipo</th><th>Úsalo para</th><th>Ejemplo</th></tr></thead>
+<tbody>
+<tr><td><strong>Página</strong></td><td>Contenido estable y principal: inicio, categorías, guías pilar, servicios.</td><td>«Cafeteras italianas: guía completa»</td></tr>
+<tr><td><strong>Entrada</strong></td><td>Contenido que se agrupa por categorías o etiquetas: reseñas, artículos, novedades.</td><td>«Reseña de la Bialetti Venus»</td></tr>
+</tbody></table></div>
+<p>La portada conviene que sea una <strong>página estática</strong> con contenido propio, no un listado de las últimas entradas.</p>
+
+<h2>La estructura mínima para empezar</h2>
+<p>Una web nueva no necesita 50 páginas. Con 5 bien pensadas ya puedes posicionar:</p>
+<div class="arbol"><span class="k">cafeterasencasa.com/</span>                    <span class="c">← Inicio: «cafetera italiana» (la palabra principal)</span>
+├── /induccion/                          <span class="c">← tipo de producto (comercial)</span>
+├── /bialetti-venus/                     <span class="c">← reseña de un modelo</span>
+├── /como-usar-cafetera-italiana/        <span class="c">← guía (informacional)</span>
+└── /como-limpiar-cafetera-italiana/     <span class="c">← guía (informacional)</span></div>
+<p>El inicio enlaza a las 4 páginas, y cada página enlaza de vuelta al inicio y a sus «hermanas» cuando tiene sentido.</p>
+
+<h2>Silos: agrupar por temas</h2>
+<p>Cuando la web crece, conviene agrupar las páginas en <strong>silos</strong>: secciones temáticas donde una página principal reúne y enlaza a todas las de su grupo. Por ejemplo, un silo por marca:</p>
+<div class="arbol"><span class="k">cafeterasencasa.com/</span>
+├── <span class="k">/bialetti/</span>                  <span class="c">← página de la marca (con texto propio)</span>
+│   ├── /bialetti/moka-express/
+│   └── /bialetti/venus/
+├── <span class="k">/delonghi/</span>
+│   ├── /delonghi/dedica/
+│   └── /delonghi/magnifica-s/
+└── <span class="k">/oroley/</span>
+    └── /oroley/classic/</div>
+<p>Cada producto vive en una sola URL dentro de su marca. La página de la marca enlaza a todos sus modelos, y cada modelo enlaza a su marca.</p>
+<details><summary>Cómo montar un silo por marcas en WordPress (paso a paso)</summary><div>
+<ol>
+  <li>Crea una <strong>categoría</strong> por marca (<code>bialetti</code>, <code>delonghi</code>) y déjalas en <code>noindex</code>.</li>
+  <li>Crea una <strong>página</strong> por marca con el mismo nombre de URL (<code>/bialetti/</code>) y un texto útil sobre la marca.</li>
+  <li>En tu plugin SEO, <strong>conserva</strong> el prefijo <code>/category/</code> para que la categoría quede en <code>/category/bialetti/</code> y libere <code>/bialetti/</code> para la página.</li>
+  <li>En <em>Enlaces permanentes</em>, usa <code>/%category%/%postname%/</code>.</li>
+  <li>Asigna cada reseña a <strong>una sola</strong> categoría de marca.</li>
+  <li>Si ya tenías URLs publicadas, crea <strong>redirecciones 301</strong> de las viejas a las nuevas.</li>
+</ol>
+<p>Si tienes pocas marcas, escribe 800–900 palabras por página de marca. Si tienes muchas, empieza con 300 y amplía las que Google muestre en Search Console.</p>
+</div></details>
+
+<h2>Bloques por atributos: atacar búsquedas transversales</h2>
+<p>¿Qué pasa con búsquedas que cruzan varias marcas, como «cafeteras para inducción» o «cafeteras de 6 tazas»? En lugar de duplicar reseñas, se crea una <strong>página transversal</strong> que muestra automáticamente los productos con ese atributo:</p>
+<ol class="pasos">
+  <li><strong>Etiqueta cada reseña con sus atributos</strong> (inducción, 6 tazas, acero…). Las etiquetas quedan en <code>noindex</code>.</li>
+  <li><strong>Crea una página</strong> <code>/cafeteras-induccion/</code> con 200–300 palabras útiles.</li>
+  <li><strong>Inserta un bloque</strong> que liste los productos con la etiqueta «inducción» (con plugins como WP Show Posts o los bloques de consulta de WordPress).</li>
+</ol>
+<p>Ventajas: cada producto sigue teniendo una única URL, las reseñas reciben más enlaces internos y la página se actualiza sola cada vez que publicas un producto nuevo.</p>
+
+<h2>Un detalle que marca la diferencia: H3 en los bloques de enlaces</h2>
+<p>Cuando muestras un bloque de tarjetas que enlazan a otras páginas, el título de cada tarjeta debe ser <code>&lt;h3&gt;</code> (o un texto normal), <strong>nunca <code>&lt;h2&gt;</code></strong>.</p>
+<div class="callout ejemplo"><span class="etq">Por qué</span>
+<p>Los <code>&lt;h2&gt;</code> le dicen a Google «este es un subtema importante de esta página». Si en tu página de «cafeteras italianas» pones seis <code>&lt;h2&gt;</code> con nombres de otras páginas («Cafeteras eléctricas», «Molinillos»…), Google puede pensar que esta página también trata esos temas y hacer que compita con las otras.</p></div>
+
+<h2>Enlazado interno: las reglas</h2>
+<ul>
+  <li><strong>Enlaza desde el texto</strong>, no solo desde el menú o la barra lateral. Un enlace dentro de un párrafo relevante pesa más.</li>
+  <li><strong>Usa textos de enlace descriptivos:</strong> «guía para limpiar la cafetera italiana» en vez de «haz clic aquí».</li>
+  <li><strong>Que el texto del enlace cumpla lo que promete:</strong> si dice «tienda de velas», que lleve a la tienda, no a un solo producto.</li>
+  <li><strong>Empuja tus páginas de dinero:</strong> las guías informativas, que suelen atraer más visitas y enlaces, deberían enlazar a tus páginas de producto o servicio.</li>
+  <li><strong>Ninguna página huérfana:</strong> toda página debe recibir al menos un enlace interno.</li>
+</ul>
+<div class="callout tip"><span class="etq">Truco</span>
+<p>Ordena tus páginas de la más fácil de posicionar a la más difícil. Haz que las fáciles enlacen a las difíciles, nunca al revés. Así la «fuerza» fluye hacia las páginas que más la necesitan y que más dinero generan.</p></div>
+
+<h2>Webs grandes: URLs planas y navegación por silos</h2>
+<p>Cuando una web ya tiene cientos de páginas y algunas posicionan muy bien, cambiar sus URLs es arriesgado. La solución que usan muchas webs grandes es híbrida:</p>
+<ul>
+  <li><strong>URLs planas:</strong> las páginas principales cuelgan de la raíz (<code>/muebles-de-palets/</code>), así nunca hay que moverlas.</li>
+  <li><strong>Navegación jerárquica:</strong> los enlaces sí siguen un orden de silo: inicio → 6 o 7 páginas pilar → categorías → artículos.</li>
+</ul>
+<p>Otras recomendaciones para cuando la web crece:</p>
+<ul>
+  <li><strong>Equilibrio de contenido:</strong> en webs que viven de vender, una proporción de alrededor de <strong>70 % páginas comerciales y 30 % informativas</strong> funciona bien (60/40 o 50/50 también es aceptable).</li>
+  <li><strong>Crece por cercanía:</strong> amplía primero los temas que ya facturan y los más cercanos a ellos, no temas lejanos.</li>
+  <li><strong>Estacionalidad:</strong> crea con tiempo las páginas de Navidad, Día de la Madre o vuelta al cole, y destácalas en la portada (máximo 3) unas semanas antes.</li>
+  <li><strong>Rediseños:</strong> «lo que funciona no se toca». Si cambias la portada, mantén el título principal, el primer párrafo y los enlaces a las categorías que más venden.</li>
+  <li><strong>Páginas sin valor para Google</strong> (filtros, búsquedas internas): <code>noindex</code> si tienen enlaces útiles, o bloqueadas en <code>robots.txt</code> si no aportan nada.</li>
+</ul>
+
+<h2>¿Y el blog?</h2>
+<p>La página <code>/blog/</code> solo merece estar indexada si alguien busca «blog de [tu tema]». Si no hay búsquedas, déjala en <code>noindex</code>. Si las hay (por ejemplo «blog de café»), dale un título, una introducción y usa la URL <code>/blog-de-cafe/</code>.</p>
+
+<h2>Casos de uso</h2>
+<div class="casos">
+  <div class="caso"><div class="avatar">☕</div><div><h4>Martín · afiliados</h4><p>Con 40 reseñas, monta un silo por marcas y tres páginas transversales: «cafeteras para inducción», «cafeteras de 6 tazas» y «cafeteras eléctricas». Las reseñas nuevas aparecen solas en esas páginas gracias a las etiquetas.</p></div></div>
+  <div class="caso"><div class="avatar">🕯️</div><div><h4>Sofía · tienda</h4><p>Sus categorías son por tipo (aromáticas, de masaje, para meditar) y sus colecciones por ocasión (regalos, Navidad). En noviembre destaca «Velas para regalar en Navidad» en la portada y la quita en enero.</p></div></div>
+  <div class="caso"><div class="avatar">🐾</div><div><h4>Ana · veterinaria</h4><p>Su arquitectura es simple: inicio → servicios (vacunas, castraciones, exóticos, urgencias). Cada artículo del blog («qué hacer si mi perro come chocolate») termina con un enlace a la página de urgencias.</p></div></div>
+</div>

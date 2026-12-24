@@ -1,5 +1,5 @@
 // Asistente de canibalización: dos páginas tuyas compiten por la misma búsqueda.
-import { $, $$, esc, store, css, clamp, fmt } from '../kit.js?v=7dcb6a00';
+import { $, $$, esc, store, css, clamp, fmt } from '../kit.js?v=32e0e528';
 
 const PRESETS = {
   fusion: { n: 'Fusionar', q: 'mejores cafeteras italianas', ua: '/mejores-cafeteras-italianas/', pa: 7, ub: '/cafeteras-italianas-recomendadas/', pb: 24, same: true, other: false },

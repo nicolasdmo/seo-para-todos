@@ -1,5 +1,5 @@
 // Juego: clasificar búsquedas según la intención de quien busca.
-import { $, $$, esc, icon, css, say } from '../kit.js?v=7dcb6a00';
+import { $, $$, esc, icon, css, say } from '../kit.js?v=32e0e528';
 
 const BUCKETS = [
   { id: 'info', n: 'Informacional', d: 'Quiere aprender o resolver una duda', i: 'book' },

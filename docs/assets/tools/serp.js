@@ -1,5 +1,5 @@
 // Simulador de resultados: mide el título y la descripción en píxeles, como Google.
-import { $, $$, esc, norm, icon, store, css, fmt } from '../kit.js?v=7dcb6a00';
+import { $, $$, esc, norm, icon, store, css, fmt } from '../kit.js?v=32e0e528';
 
 const PRESETS = {
   sofia: { label: 'Sofía · tienda', site: 'Velas del Sur', title: 'Velas de soja aromáticas artesanales | Velas del Sur', url: 'velasdelsur.com/velas-de-soja', desc: 'Velas de soja hechas a mano en 24 aromas, con mecha de algodón y 40 horas de duración. Envío a todo el país. Elige la tuya.', kw: 'velas de soja' },

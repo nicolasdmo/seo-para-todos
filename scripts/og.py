@@ -66,6 +66,19 @@ def results_motif(draw, x, y):
         draw.rounded_rectangle((x + 50, top + 22, x + 50 + int(wdt * 0.72), top + 31), radius=5, fill=(70, 78, 84) if i == 0 else (40, 47, 52))
 
 
+def video_motif(draw, x, y):
+    """Una miniatura de video esquemática: botón circular de reproducir, barra de progreso y título."""
+    w, h = 224, 126
+    draw.rounded_rectangle((x, y, x + w, y + h), radius=14, fill=RULE)
+    cx, cy = x + w // 2, y + h // 2 - 4
+    draw.ellipse((cx - 26, cy - 26, cx + 26, cy + 26), fill=RED)
+    draw.polygon([(cx - 8, cy - 12), (cx - 8, cy + 12), (cx + 13, cy)], fill=(255, 255, 255))
+    draw.rounded_rectangle((x + 14, y + h - 16, x + w - 14, y + h - 11), radius=2, fill=(70, 78, 84))
+    draw.rounded_rectangle((x + 14, y + h - 16, x + 14 + int((w - 28) * 0.62), y + h - 11), radius=2, fill=RED)
+    draw.rounded_rectangle((x, y + h + 12, x + int(w * 0.92), y + h + 24), radius=6, fill=RULE)
+    draw.rounded_rectangle((x, y + h + 32, x + int(w * 0.6), y + h + 41), radius=5, fill=(40, 47, 52))
+
+
 def card(page, total_tools):
     img = Image.new("RGB", (W, H), INK)
     d = ImageDraw.Draw(img)
@@ -80,7 +93,7 @@ def card(page, total_tools):
     slug = page["slug"]
     if slug == "inicio":
         kicker = "Guía gratuita en español"
-        title = "Aprende SEO desde cero, con ejemplos y herramientas"
+        title = "Aprende SEO y YouTube desde cero, con ejemplos y herramientas"
     elif page.get("lesson"):
         kicker = f"Lección {page['lesson']} de {page['total']} · {page['group']}"
         title = page["title"]
@@ -91,7 +104,10 @@ def card(page, total_tools):
         kicker = page["group"] if page["group"] not in ("Empezar", "Herramientas") else "Guía gratuita de SEO"
         title = page["title"]
 
-    results_motif(d, W - PAD - 350, PAD - 4)
+    if page.get("group") == "YouTube":
+        video_motif(d, W - PAD - 224, PAD - 8)
+    else:
+        results_motif(d, W - PAD - 350, PAD - 4)
 
     kf = font("segoeuib.ttf", 30)
     d.text((PAD, 196), kicker, font=kf, fill=MUTED)

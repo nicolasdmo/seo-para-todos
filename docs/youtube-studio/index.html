@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Studio: qué métricas mirar y cómo mejorar el canal</title>
+<meta name="description" content="Qué métricas de YouTube Studio importan, cómo encontrar los videos que mueven tu canal, diagnosticar uno que no despega y qué pide YouTube para monetizar.">
+<link rel="canonical" href="https://nicolasdmo.github.io/seo-para-todos/youtube-studio/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO para todos">
+<meta property="og:title" content="YouTube Studio: qué métricas mirar y cómo mejorar el canal">
+<meta property="og:description" content="Qué métricas de YouTube Studio importan, cómo encontrar los videos que mueven tu canal, diagnosticar uno que no despega y qué pide YouTube para monetizar.">
+<meta property="og:url" content="https://nicolasdmo.github.io/seo-para-todos/youtube-studio/">
+<meta property="og:image" content="https://nicolasdmo.github.io/seo-para-todos/assets/og/youtube-studio.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10191e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;family=Source+Serif+4:opsz,wght@8..60,600..700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=32e0e528">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://nicolasdmo.github.io/seo-para-todos/"},{"@type":"ListItem","position":2,"name":"Medir en YouTube Studio","item":"https://nicolasdmo.github.io/seo-para-todos/youtube-studio/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Mide, aprende y mejora con YouTube Studio","headline":"Mide, aprende y mejora con YouTube Studio","description":"Qué métricas de YouTube Studio importan, cómo encontrar los videos que mueven tu canal, diagnosticar uno que no despega y qué pide YouTube para monetizar.","inLanguage":"es","url":"https://nicolasdmo.github.io/seo-para-todos/youtube-studio/","educationalLevel":"Intermedio","timeRequired":"PT6M","learningResourceType":"Lección","isPartOf":{"@type":"WebSite","name":"SEO para todos","url":"https://nicolasdmo.github.io/seo-para-todos/"}}</script>
+</head>
+<body class="t-doc" data-base="../" data-slug="youtube-studio" data-lessons="23">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 7"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+<symbol id="i-arrowR" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-arrowL" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.3 1 2.2h5.2c0-.9.4-1.7 1-2.2A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.5L4.6 18.6A1.6 1.6 0 0 0 6 21h12a1.6 1.6 0 0 0 1.4-2.4L14 9.5V3"/><path d="M7.5 15h9"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></symbol>
+<symbol id="i-listcheck" viewBox="0 0 24 24"><path d="m3.5 6 1.5 1.5L8 4.5M3.5 12l1.5 1.5L8 10.5M3.5 18l1.5 1.5 3-3"/><path d="M11 6h10M11 12h10M11 18h10"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-replay" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3.5 8.5"/><path d="M3.5 3.5v5h5"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.4l2.4 11.3a1 1 0 0 0 1 .8h9.3a1 1 0 0 0 1-.8l1.6-7.3H6"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.7 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.8 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3.5 13.9 9l5.6 2-5.6 2L12 18.5 10.1 13 4.5 11l5.6-2z"/><path d="M19 3v3M17.5 4.5h3"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M2.5 20h19"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12h.01"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3.5 2.5 8.5 12 13.5l9.5-5z"/><path d="m2.5 12.5 9.5 5 9.5-5"/><path d="m2.5 16.5 9.5 5 9.5-5"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="m14.5 7.5 3 3"/></symbol>
+<symbol id="i-type" viewBox="0 0 24 24"><path d="M5 7V5h14v2M12 5v14M9 19h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5 4.5 14H11l-1 7.5L19.5 10H13z"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+<symbol id="i-money" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.8-8.8M17 6l2.5 2.5M14.5 8.5l2 2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M3.5 9.5 5 4h14l1.5 5.5"/><path d="M3.5 9.5a2.8 2.8 0 0 0 5.6 0 2.8 2.8 0 0 0 5.8 0 2.8 2.8 0 0 0 5.6 0"/><path d="M5 12v8h14v-8M10 20v-5h4v5"/></symbol>
+<symbol id="i-audit" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8M7.8 10.6l1.9 1.9 3.6-3.8"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.9M12 17h.01"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12.2V4h8.2l9 9-8.2 8.2z"/><circle cx="7.5" cy="8.5" r="1.4"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></symbol>
+<symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3.5 18.5 10l-6 1.8-2.3 6z"/><path d="m12.5 11.8 5 5"/></symbol>
+<symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h15M4 15h15M10 3 8 21M16 3l-2 18"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></symbol>
+<symbol id="i-tree" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h3.5"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-split" viewBox="0 0 24 24"><path d="M6 3v6a6 6 0 0 0 6 6 6 6 0 0 1 6 6M18 3v6a6 6 0 0 1-6 6"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="m3 7 6 6 4-4 8 8"/><path d="M15 17h6v-6"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="10" width="18" height="10.5" rx="2"/><path d="M3.6 10 2.9 7.4a1.6 1.6 0 0 1 1.1-2l13.5-3.6a1.6 1.6 0 0 1 2 1.1l.7 2.6z"/><path d="m7.2 4.6 2.1 4M12.6 3.2l2.1 3.9"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m3.5 17.5 5.2-4.6 3.8 3.2 3-2.4 5 3.8"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2H4.5z"/><path d="M10 21h4"/></symbol>
+<symbol id="p-ana" viewBox="0 0 48 48"><g style="fill:var(--slate)"><ellipse cx="24" cy="31.5" rx="10.5" ry="8.5"/><ellipse cx="12.5" cy="20" rx="4.2" ry="5.4" transform="rotate(-22 12.5 20)"/><ellipse cx="19.5" cy="12.5" rx="4.2" ry="5.6" transform="rotate(-6 19.5 12.5)"/><ellipse cx="28.5" cy="12.5" rx="4.2" ry="5.6" transform="rotate(6 28.5 12.5)"/><ellipse cx="35.5" cy="20" rx="4.2" ry="5.4" transform="rotate(22 35.5 20)"/></g><ellipse cx="20.5" cy="28.5" rx="5" ry="2.6" fill="#fff" opacity=".25"/></symbol>
+<symbol id="p-martin" viewBox="0 0 48 48"><rect x="22" y="3.5" width="4" height="3.5" rx="1" fill="#3a3f43"/><path d="M14.5 8h19l-1.6 3.5H16.1z" fill="#aab3b9"/><path d="M16.2 11.5h15.6L29 23H19z" fill="#9aa4ab"/><path d="M16.2 11.5l-3.7 1.4 3.2 1.4z" fill="#8a949b"/><rect x="18" y="23" width="12" height="3.2" rx="1" fill="#7d878e"/><path d="M18.4 26.2h11.2L33.5 42h-19z" fill="#9aa4ab"/><path d="M24 11.5h7.8L29 23h-5zM24 26.2h5.6L33.5 42H24z" fill="#000" opacity=".16"/><path d="M17.8 13.2 19.9 21.6M19.4 28 17 39.6" stroke="#fff" stroke-width="1.3" opacity=".45"/><path d="M31.5 13.5h3.8a2.2 2.2 0 0 1 2.2 2.2v4.6a2.2 2.2 0 0 1-2.2 2.2H30" fill="none" stroke="#2b2f32" stroke-width="3" stroke-linecap="round"/><ellipse cx="24" cy="43.3" rx="11" ry="1.6" fill="#000" opacity=".12"/></symbol>
+<symbol id="p-sofia" viewBox="0 0 48 48"><path d="M24 4.5c3.2 4.2 4.8 6.8 4.8 9.4a4.8 4.8 0 0 1-9.6 0c0-2.6 1.6-5.2 4.8-9.4z" fill="#f2a600"/><path d="M24 9.8c1.5 2.1 2.2 3.4 2.2 4.6a2.2 2.2 0 0 1-4.4 0c0-1.2.7-2.5 2.2-4.6z" fill="#ffe7a3"/><path d="M24 18.6v3.2" stroke="#3b3b3b" stroke-width="1.6" stroke-linecap="round"/><rect x="12.5" y="21" width="23" height="22.5" rx="4.5" fill="#cfe0e8"/><rect x="14.2" y="25.2" width="19.6" height="16.6" rx="3" fill="#f6ead5"/><rect x="12.5" y="31" width="23" height="6.4" style="fill:var(--red)" opacity=".9"/><rect x="27.5" y="21" width="8" height="22.5" rx="4" fill="#000" opacity=".08"/><path d="M15.6 24.2v15.6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".8"/><ellipse cx="24" cy="44.4" rx="12" ry="1.5" fill="#000" opacity=".12"/></symbol>
+</defs></svg>
+<div class="rprog" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="top-in">
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir el índice de lecciones"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+    <a class="brand" href="../">SEO para todos</a>
+    <nav class="top-nav" aria-label="Principal"><a href="../laboratorio/">Laboratorio</a><a href="../plan-90-dias/">Plan de 90 días</a><a href="../glosario/">Glosario</a><a href="../checklist/">Checklist</a></nav>
+    <button class="search-btn" type="button" aria-label="Buscar en la guía (Ctrl + K)"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button>
+  </div>
+</header>
+<div class="wrap w-doc">
+  <nav class="side" id="menu" aria-label="Lecciones"><div class="side-in"><a class="side-home" href="../"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrowL"/></svg> Volver al inicio</a><div class="s-g"><p class="s-gt">Empezar</p><ul><li><a href="../plan-90-dias/" data-slug="plan-90-dias"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg></span><span class="s-t">Plan de 90 días</span></a></li></ul></div><div class="s-g"><p class="s-gt">Fundamentos</p><ul><li><a href="../intencion-de-busqueda/" data-slug="intencion-de-busqueda"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-compass"/></svg></span><span class="s-t">Intención de búsqueda</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../palabras-clave/" data-slug="palabras-clave"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-key"/></svg></span><span class="s-t">Palabras clave</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../elegir-tema-y-nicho/" data-slug="elegir-tema-y-nicho"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-target"/></svg></span><span class="s-t">Elegir tema y validar</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li></ul></div><div class="s-g"><p class="s-gt">Construir tu web</p><ul><li><a href="../dominio-hosting-wordpress/" data-slug="dominio-hosting-wordpress"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></span><span class="s-t">Dominio, hosting y WordPress</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../arquitectura-web/" data-slug="arquitectura-web"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-tree"/></svg></span><span class="s-t">Arquitectura y enlazado interno</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../redaccion-seo/" data-slug="redaccion-seo"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pen"/></svg></span><span class="s-t">Redacción y contenido</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../titulos-y-meta-descripciones/" data-slug="titulos-y-meta-descripciones"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-type"/></svg></span><span class="s-t">Títulos que consiguen clics</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../seo-tecnico/" data-slug="seo-tecnico"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bolt"/></svg></span><span class="s-t">SEO técnico sin miedo</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li></ul></div><div class="s-g"><p class="s-gt">Crecer y medir</p><ul><li><a href="../enlaces-link-building/" data-slug="enlaces-link-building"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-link"/></svg></span><span class="s-t">Enlaces y reputación</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../monetizacion/" data-slug="monetizacion"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-money"/></svg></span><span class="s-t">Ganar dinero con tu web</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../search-console/" data-slug="search-console"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg></span><span class="s-t">Medir y mejorar</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../seo-e-ia/" data-slug="seo-e-ia"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-sparkle"/></svg></span><span class="s-t">SEO en la era de la IA</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li></ul></div><div class="s-g"><p class="s-gt">Especialidades</p><ul><li><a href="../seo-local/" data-slug="seo-local"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg></span><span class="s-t">SEO local</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../seo-tiendas-online/" data-slug="seo-tiendas-online"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg></span><span class="s-t">SEO para tiendas</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../auditoria-seo/" data-slug="auditoria-seo"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-audit"/></svg></span><span class="s-t">Auditoría SEO</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../actualizaciones-y-penalizaciones/" data-slug="actualizaciones-y-penalizaciones"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><span class="s-t">Actualizaciones y caídas</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li></ul></div><div class="s-g"><p class="s-gt">YouTube</p><ul><li><a href="../youtube-algoritmo/" data-slug="youtube-algoritmo"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-video"/></svg></span><span class="s-t">Cómo recomienda YouTube</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../youtube-ideas/" data-slug="youtube-ideas"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bulb"/></svg></span><span class="s-t">Ideas para videos</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../youtube-titulos-miniaturas/" data-slug="youtube-titulos-miniaturas"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-image"/></svg></span><span class="s-t">Títulos y miniaturas</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../youtube-retencion/" data-slug="youtube-retencion"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg></span><span class="s-t">Retención</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../youtube-descripcion-capitulos/" data-slug="youtube-descripcion-capitulos"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg></span><span class="s-t">Descripción y capítulos</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../youtube-crecer-canal/" data-slug="youtube-crecer-canal"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg></span><span class="s-t">Hacer crecer el canal</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li><li><a href="../youtube-studio/" data-slug="youtube-studio" aria-current="page"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-trend"/></svg></span><span class="s-t">Medir en YouTube Studio</span><span class="s-ok" title="Completada"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span></a></li></ul></div><div class="s-g"><p class="s-gt">Herramientas</p><ul><li><a href="../laboratorio/" data-slug="laboratorio"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-flask"/></svg></span><span class="s-t">Laboratorio</span></a></li><li><a href="../checklist/" data-slug="checklist"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-listcheck"/></svg></span><span class="s-t">Checklist SEO</span></a></li><li><a href="../glosario/" data-slug="glosario"><span class="s-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-tag"/></svg></span><span class="s-t">Glosario SEO</span></a></li></ul></div></div></nav>
+  <main id="contenido" class="main">
+    <header class="phead">
+  <nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a><span aria-hidden="true">/</span><span>YouTube</span></nav>
+  <p class="kicker"><span class="k-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-trend"/></svg></span>Lección 23 de 23 · YouTube</p>
+  <h1>Mide, aprende y mejora con YouTube Studio</h1>
+  <p class="lead">YouTube Studio tiene más números de los que puedes mirar. La buena noticia es que no hace falta mirarlos todos: con unos pocos, bien leídos, sabes qué funciona, qué no y qué cambiar primero.</p>
+  <p class="facts"><span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg> 6 min de lectura</span><span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-target"/></svg> Nivel intermedio</span><span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-flask"/></svg> 1 herramienta</span></p>
+  <nav class="secs" aria-label="Secciones de la página"><div class="scroll"><a href="#las-metricas-que-importan">Las métricas que importan</a><a href="#pocos-videos-hacen-casi-todo">Pocos videos hacen casi todo</a><a href="#un-cambio-a-la-vez">Un cambio a la vez</a><a href="#por-que-no-despega-mi-video">¿Por qué no despega mi video?</a><a href="#los-errores-mas-comunes">Los errores más comunes</a><a href="#ganar-dinero-con-el-canal">Ganar dinero con el canal</a><a href="#antes-de-publicar-un-video">Antes de publicar un video</a><a href="#asi-lo-hicieron">Así lo hicieron</a><a href="#resumen">Resumen</a></div></nav>
+</header>
+    <article class="art"><h2 id="las-metricas-que-importan">Las métricas que importan</h2>
+<div class="tabla-wrap"><table class="stack">
+<thead><tr><th>Métrica</th><th>Qué te dice</th><th>Dónde está</th></tr></thead>
+<tbody>
+<tr><td>Impresiones</td><td data-l="Te dice">Cuántas veces YouTube mostró tu miniatura. Si son pocas, el problema está en el tema o en el alcance.</td><td data-l="Dónde">Alcance</td></tr>
+<tr><td>CTR de impresiones</td><td data-l="Te dice">Si la miniatura y el título convencen. Compáralo con el promedio de tu canal.</td><td data-l="Dónde">Alcance</td></tr>
+<tr><td>Fuentes de tráfico</td><td data-l="Te dice">Por dónde llega la gente: búsqueda, Inicio, sugeridos, Shorts o fuera de YouTube.</td><td data-l="Dónde">Alcance</td></tr>
+<tr><td>Duración media y porcentaje medio visto</td><td data-l="Te dice">Si el video cumple lo que promete.</td><td data-l="Dónde">Interacción</td></tr>
+<tr><td>Retención de la audiencia</td><td data-l="Te dice">En qué momento exacto se va la gente.</td><td data-l="Dónde">Interacción</td></tr>
+<tr><td>Espectadores nuevos y recurrentes</td><td data-l="Te dice">Si llegas a gente nueva y si los de siempre vuelven.</td><td data-l="Dónde">Audiencia</td></tr>
+<tr><td>Suscriptores obtenidos</td><td data-l="Te dice">Qué videos convierten espectadores en seguidores.</td><td data-l="Dónde">Contenido</td></tr>
+<tr><td>Cuándo está tu público en YouTube</td><td data-l="Te dice">Los días y horarios en que tu público se conecta, para elegir cuándo publicar.</td><td data-l="Dónde">Audiencia</td></tr>
+</tbody></table></div>
+<p>Mira los números de cada video comparados con lo habitual de tu canal, no con los de otros canales. Studio te ayuda: muestra cómo va un video nuevo frente a tus últimos videos en el mismo momento de vida.</p>
+
+<h2 id="pocos-videos-hacen-casi-todo">Pocos videos hacen casi todo</h2>
+<p>En casi todos los canales, unos pocos videos traen la mayor parte de las vistas. Encontrarlos es la forma más rápida de saber qué funciona. Ordena tus videos por vistas de los últimos 90 días en la pestaña <strong>Contenido</strong>:</p>
+<p class="barras-t">Vistas de los últimos 90 días en el canal de Martín (ejemplo)</p>
+<div class="barras" data-reveal>
+  <div class="barra hi"><span>3 errores</span><div class="bt" style="--v:1.000"><i></i><b>48 mil</b></div></div>
+  <div class="barra hi"><span>Limpiarla</span><div class="bt" style="--v:0.646"><i></i><b>31 mil</b></div></div>
+  <div class="barra"><span>La junta</span><div class="bt" style="--v:0.204"><i></i><b>9,8 mil</b></div></div>
+  <div class="barra"><span>Materiales</span><div class="bt" style="--v:0.129"><i></i><b>6,2 mil</b></div></div>
+  <div class="barra"><span>Cuánto café</span><div class="bt" style="--v:0.102"><i></i><b>4,9 mil</b></div></div>
+  <div class="barra"><span>Café amargo</span><div class="bt" style="--v:0.077"><i></i><b>3,7 mil</b></div></div>
+  <div class="barra"><span>5 cafés</span><div class="bt" style="--v:0.065"><i></i><b>3,1 mil</b></div></div>
+  <div class="barra"><span>Para muchos</span><div class="bt" style="--v:0.046"><i></i><b>2,2 mil</b></div></div>
+  <div class="barra"><span>Mi rutina</span><div class="bt" style="--v:0.027"><i></i><b>1,3 mil</b></div></div>
+  <div class="barra"><span>Historia</span><div class="bt" style="--v:0.017"><i></i><b>800</b></div></div>
+</div>
+<p class="fuente">Caso ficticio con fines didácticos. Los dos primeros videos suman el 71 % de las vistas del canal.</p>
+<p>Para cada video que destaca, pregúntate qué tiene de distinto: el tema, la promesa del título, la miniatura, la duración, la fuente de tráfico. Y haz más de eso. En el caso de Martín, los dos videos que más rinden resuelven un problema concreto de la cafetera; los que menos, hablan de él o de temas generales.</p>
+
+<h2 id="un-cambio-a-la-vez">Un cambio a la vez</h2>
+<p>Cuando quieras mejorar un video que ya publicaste, trátalo como un experimento:</p>
+<ol class="pasos">
+  <li><strong>Elige un video con margen:</strong> muchas impresiones y CTR bajo, o buena retención y pocas impresiones.</li>
+  <li><strong>Escribe qué crees que falla:</strong> «la miniatura no muestra el problema».</li>
+  <li><strong>Cambia solo eso.</strong> Si cambias miniatura, título y descripción a la vez, no sabrás qué funcionó.</li>
+  <li><strong>Espera alrededor de una semana</strong> y compara con la semana anterior, mirando la misma fuente de tráfico.</li>
+  <li><strong>Anota el resultado</strong>, funcione o no. Con el tiempo, esas notas valen oro.</li>
+</ol>
+
+<h2 id="por-que-no-despega-mi-video">¿Por qué no despega mi video?</h2>
+<p>Abre las estadísticas del video en YouTube Studio y responde estas preguntas. Te llevan, en orden, a la causa más probable:</p>
+<section class="toolbox" id="h-despegue" aria-label="¿Por qué no despega mi video?">
+  <header class="tb-head"><span class="tb-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-help"/></svg></span><div><p class="tb-k">Herramienta interactiva</p><h3 class="tb-t">¿Por qué no despega mi video?</h3><p class="tb-d">Responde unas preguntas con tus datos de YouTube Studio y descubre qué cambiar primero: miniatura, inicio o tema.</p></div></header>
+  <div class="tb-body" data-tool="arbol" data-arg="despegue"><p class="tb-load">Cargando la herramienta…</p><noscript><p>Esta herramienta necesita JavaScript activado.</p></noscript></div>
+</section>
+
+<h2 id="los-errores-mas-comunes">Los errores más comunes</h2>
+<div class="cards">
+  <div class="card"><span class="big">1</span><h4>Grabar sin pensar en quién mira</h4><p>Elegir temas porque te gustan a ti, sin comprobar que a alguien más le interesen.</p></div>
+  <div class="card"><span class="big">2</span><h4>Miniatura y título a último momento</h4><p>Son lo que decide el clic. Merecen tanto tiempo como la edición.</p></div>
+  <div class="card"><span class="big">3</span><h4>Intros largas</h4><p>Saludos, logos y pedidos de suscripción antes de dar algo: la gente se va.</p></div>
+  <div class="card"><span class="big">4</span><h4>Cambiar de tema todo el tiempo</h4><p>YouTube no sabe a quién recomendarte, y tu público no sabe qué esperar.</p></div>
+  <div class="card"><span class="big">5</span><h4>Mirar solo los suscriptores</h4><p>Las vistas, el tiempo de visualización y los espectadores recurrentes dicen mucho más.</p></div>
+  <div class="card"><span class="big">6</span><h4>Rendirse a los diez videos</h4><p>La mayoría de los canales tarda meses en encontrar su formato. Cada video enseña algo.</p></div>
+</div>
+
+<h2 id="ganar-dinero-con-el-canal">Ganar dinero con el canal</h2>
+<p>La forma más conocida es el <strong>Programa de socios de YouTube</strong>, que te paga una parte de lo que generan los anuncios de tus videos. Hoy, para entrar con anuncios hace falta:</p>
+<ul>
+  <li><strong>1.000 suscriptores</strong>, y además</li>
+  <li><strong>4.000 horas de visualización públicas</strong> en los últimos 12 meses, o <strong>10 millones de vistas válidas de Shorts</strong> en los últimos 90 días.</li>
+</ul>
+<p>En algunos países hay un primer nivel con requisitos más bajos, desde 500 suscriptores, que habilita funciones de apoyo de los fans, como las membresías del canal, pero no los anuncios.</p>
+<div class="callout actual"><span class="etq">Cambio anunciado</span>
+<p>YouTube anunció que, desde febrero de 2027, los requisitos para entrar al programa serán más altos. Antes de hacer planes, revisa los requisitos vigentes en la página oficial del Programa de socios, en la ayuda de YouTube.</p></div>
+<p>Los anuncios no son la única opción, y para muchos canales tampoco la principal:</p>
+<ul>
+  <li><strong>Tus propios productos o servicios:</strong> los turnos de Ana, las velas de Sofía. Un canal chico con un buen producto puede ganar más que uno grande con anuncios.</li>
+  <li><strong>Enlaces de afiliado:</strong> como en la web de Martín, avisando siempre que lo son.</li>
+  <li><strong>Marcas que patrocinan un video:</strong> al publicarlo, marca en Studio que incluye promoción pagada. Es obligatorio.</li>
+  <li><strong>Membresías y aportes de tu público</strong>, cuando tu canal cumple los requisitos.</li>
+</ul>
+<p>Para entender cuánto deja cada vista, Studio muestra el <strong>RPM</strong>: lo que ganas, en promedio, cada 1.000 vistas. Cambia mucho según el tema y el país del público. Si quieres comparar modelos, repasa la lección de <a href="../monetizacion/">monetización</a>.</p>
+
+<h2 id="antes-de-publicar-un-video">Antes de publicar un video</h2>
+<p>Marca cada punto antes de tocar «Publicar». Tu progreso se guarda en este navegador.</p>
+<div data-checklist="yt-publicar" data-unit="puntos" data-done="listos">
+<div class="progreso">
+  <p><span data-cl-txt></span><span class="row"><button type="button" class="btn btn-s" data-cl-print><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg>Imprimir</button><button type="button" class="btn btn-s" data-cl-reset><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-undo"/></svg>Empezar de nuevo</button></span></p>
+  <div class="meter" data-cl-meter><i></i></div>
+</div>
+<h3>La idea</h3>
+<ul class="check-list">
+  <li><label><input type="checkbox" id="yt01"><span><span>Sé para quién es el video y qué problema o curiosidad resuelve.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt02"><span><span>Comprobé que hay demanda: búsquedas, preguntas o videos atípicos del tema.</span><small><a href="../youtube-ideas/">Lección: ideas para videos</a></small></span></label></li>
+  <li><label><input type="checkbox" id="yt03"><span><span>Sé si es un video de búsqueda o de descubrimiento.</span></span></label></li>
+</ul>
+<h3>Título y miniatura</h3>
+<ul class="check-list">
+  <li><label><input type="checkbox" id="yt04"><span><span>El título dice lo importante en las primeras palabras.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt05"><span><span>La miniatura se entiende en un segundo, en tamaño chico, y no repite el título.</span><small><a href="../youtube-titulos-miniaturas/">Lección: títulos y miniaturas</a></small></span></label></li>
+  <li><label><input type="checkbox" id="yt06"><span><span>Diseñé al menos dos versiones de la miniatura y elegí la mejor.</span></span></label></li>
+</ul>
+<h3>El video</h3>
+<ul class="check-list">
+  <li><label><input type="checkbox" id="yt07"><span><span>Los primeros 15 segundos confirman la promesa, sin presentaciones largas.</span><small><a href="../youtube-retencion/">Lección: retención</a></small></span></label></li>
+  <li><label><input type="checkbox" id="yt08"><span><span>Corté silencios, repeticiones y partes que no suman.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt09"><span><span>El cierre es corto y deja lugar para la pantalla final.</span></span></label></li>
+</ul>
+<h3>Descripción y extras</h3>
+<ul class="check-list">
+  <li><label><input type="checkbox" id="yt10"><span><span>La descripción empieza contando de qué trata el video.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt11"><span><span>Los capítulos empiezan en 0:00, son al menos tres y van en orden.</span><small><a href="../youtube-descripcion-capitulos/">Lección: descripción y capítulos</a></small></span></label></li>
+  <li><label><input type="checkbox" id="yt12"><span><span>Revisé los subtítulos automáticos.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt13"><span><span>Agregué el video a una lista de reproducción del tema.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt14"><span><span>Configuré la pantalla final con el siguiente video lógico.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt15"><span><span>Si corresponde, marqué la promoción pagada o el contenido alterado o sintético.</span></span></label></li>
+</ul>
+<h3>Después de publicar</h3>
+<ul class="check-list">
+  <li><label><input type="checkbox" id="yt16"><span><span>Respondí los primeros comentarios y fijé uno.</span></span></label></li>
+  <li><label><input type="checkbox" id="yt17"><span><span>A la semana, comparé el CTR y la retención con los de mis otros videos.</span></span></label></li>
+</ul>
+</div>
+
+<h2 id="asi-lo-hicieron">Así lo hicieron</h2>
+<div class="casos">
+  <div class="caso"><div class="avatar"><svg class="pers" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#p-martin"/></svg></div><div><h4>Martín · canal de cafeteras</h4><p class="rol">Más de lo que funciona</p><p>Al ordenar sus videos por vistas, vio que los que resuelven un problema concreto traían casi todo. Dejó de grabar opiniones generales y planificó diez videos más de problemas y errores. En seis meses duplicó las vistas del canal.</p></div></div>
+  <div class="caso"><div class="avatar"><svg class="pers" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#p-sofia"/></svg></div><div><h4>Sofía · velas</h4><p class="rol">Un diagnóstico a tiempo</p><p>Un video sobre aromas no despegaba. El diagnóstico la llevó al empaque: tenía impresiones, pero un CTR de la mitad de lo habitual. Cambió la miniatura por una con el resultado final y, a la semana, el video empezó a aparecer en los sugeridos.</p></div></div>
+  <div class="caso"><div class="avatar"><svg class="pers" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#p-ana"/></svg></div><div><h4>Ana · veterinaria</h4><p class="rol">Su modelo no son los anuncios</p><p>Su canal no llega a los requisitos del Programa de socios, y no le importa: cada video termina con cómo pedir un turno. Desde Studio mira qué videos traen más espectadores nuevos de su ciudad y graba más sobre esos temas.</p></div></div>
+</div>
+<p class="fuente">Casos ficticios con fines didácticos.</p>
+
+<div class="resumen"><h2 id="resumen">Resumen</h2><ul>
+  <li>Con pocas métricas alcanza: impresiones, CTR, fuentes de tráfico, retención y espectadores nuevos y recurrentes.</li>
+  <li>Compara cada video con lo habitual de tu canal, no con otros canales.</li>
+  <li>Unos pocos videos hacen casi todo: encuentra qué tienen en común y haz más de eso.</li>
+  <li>Mejora tus videos con un cambio a la vez y espera una semana antes de sacar conclusiones.</li>
+  <li>Para monetizar con anuncios hacen falta 1.000 suscriptores y 4.000 horas, o 10 millones de vistas de Shorts. Desde febrero de 2027 serán más altos.</li>
+</ul></div></article>
+    <section class="lend" aria-label="Progreso">
+  <button class="done-btn" type="button" data-slug="youtube-studio" aria-pressed="false"><span class="db-box"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="db-t">Marcar la lección como completada</span></button>
+  <p class="lend-n">Tu progreso se guarda solo en este navegador.</p>
+</section>
+    <nav class="pager" aria-label="Anterior y siguiente">
+    <a class="pg-prev" href="../youtube-crecer-canal/"><span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrowL"/></svg> Anterior</span><strong>Hacer crecer el canal</strong></a>
+    <a class="pg-next" href="../laboratorio/"><span>Siguiente <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrowR"/></svg></span><strong>Laboratorio</strong></a>
+  </nav>
+  </main>
+  <aside class="toc" aria-label="En esta página"><p class="toc-t">En esta página</p><ul><li><a href="#las-metricas-que-importan">Las métricas que importan</a></li><li><a href="#pocos-videos-hacen-casi-todo">Pocos videos hacen casi todo</a></li><li><a href="#un-cambio-a-la-vez">Un cambio a la vez</a></li><li><a href="#por-que-no-despega-mi-video">¿Por qué no despega mi video?</a></li><li><a href="#los-errores-mas-comunes">Los errores más comunes</a></li><li><a href="#ganar-dinero-con-el-canal">Ganar dinero con el canal</a></li><li><a href="#antes-de-publicar-un-video">Antes de publicar un video</a></li><li><a href="#asi-lo-hicieron">Así lo hicieron</a></li><li><a href="#resumen">Resumen</a></li></ul></aside>
+</div>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="f-brand"><a class="brand" href="../">SEO para todos</a><p>Guía práctica de SEO en español para Google y YouTube, con ejemplos, casos reales y herramientas para practicar.</p><p class="f-small">Contenido educativo y gratuito. Los personajes, sitios y cifras de los ejemplos son ficticios. Las reglas de los buscadores cambian: consulta siempre la documentación oficial.</p></div>
+    <div><p class="f-t">Empieza</p><ul><li><a href="../intencion-de-busqueda/">Lección 1: Intención de búsqueda</a></li><li><a href="../plan-90-dias/">Plan de 90 días</a></li><li><a href="../checklist/">Checklist SEO</a></li><li><a href="../glosario/">Glosario</a></li></ul></div>
+    <div><p class="f-t">Laboratorio</p><ul><li><a href="../laboratorio/#serp">Simulador de resultados</a></li><li><a href="../laboratorio/#intencion">Clasifica la intención</a></li><li><a href="../laboratorio/#enlaces">Laboratorio de enlaces</a></li><li><a href="../laboratorio/#paja">Detector de relleno</a></li><li><a href="../laboratorio/#cls">Velocidad en cámara lenta</a></li><li><a href="../laboratorio/#arbol">¿Indexar o no indexar?</a></li><li><a href="../laboratorio/">Ver las 17 herramientas</a></li></ul></div>
+    <div><p class="f-t">Fuentes oficiales</p><ul><li><a href="https://developers.google.com/search/docs?hl=es" rel="noopener">Google Search Central</a></li><li><a href="https://search.google.com/search-console" rel="noopener">Google Search Console</a></li><li><a href="https://pagespeed.web.dev/" rel="noopener">PageSpeed Insights</a></li><li><a href="https://status.search.google.com/" rel="noopener">Estado de la Búsqueda de Google</a></li><li><a href="https://support.google.com/youtube/?hl=es" rel="noopener">Ayuda de YouTube</a></li></ul></div>
+  </div>
+</footer>
+<div class="pal" id="pal" hidden>
+  <div class="pal-bg" data-close></div>
+  <div class="pal-box" role="dialog" aria-modal="true" aria-label="Buscar en la guía">
+    <div class="pal-in"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input id="pal-q" type="search" placeholder="Busca una lección, un término o una herramienta" autocomplete="off" spellcheck="false" aria-controls="pal-res" aria-autocomplete="list"><button class="pal-x" type="button" data-close aria-label="Cerrar">Esc</button></div>
+    <div class="pal-res" id="pal-res" role="listbox" aria-label="Resultados"></div>
+    <p class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> para moverte</span><span><kbd>Enter</kbd> para abrir</span><span><kbd>Esc</kbd> para cerrar</span></p>
+  </div>
+</div>
+<script type="module" src="../assets/app.js?v=32e0e528"></script>
+</body>
+</html>

@@ -218,8 +218,9 @@ $$('[data-tabs]').forEach((wrap) => {
       if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
     });
   });
+  const pedida = tabs.find((t) => location.hash === `#${t.getAttribute('aria-controls')}`);
   const saved = document.getElementById(store.get(key, ''));
-  select(tabs.includes(saved) ? saved : tabs[0]);
+  select(pedida || (tabs.includes(saved) ? saved : tabs[0]));
 });
 
 /* ---------- Glosario: buscador e índice alfabético ---------- */

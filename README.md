@@ -1,6 +1,6 @@
 # SEO para todos
 
-Guía práctica de SEO en español para un público amplio: 16 lecciones cortas con ejemplos y casos de uso, un plan de 90 días y un laboratorio con 11 herramientas interactivas que funcionan en el navegador.
+Guía práctica de SEO en español para un público amplio, para webs y para canales de YouTube: 23 lecciones cortas con ejemplos y casos de uso, un plan de 90 días y un laboratorio con 17 herramientas interactivas que funcionan en el navegador.
 
 **Sitio:** https://nicolasdmo.github.io/seo-para-todos/
 
@@ -25,16 +25,28 @@ Guía práctica de SEO en español para un público amplio: 16 lecciones cortas 
 | 15 | Auditoría SEO | Seis pasos, los errores más comunes y una matriz de prioridades |
 | 16 | Actualizaciones y penalizaciones | Core updates, acciones manuales y **diagnóstico de una caída** |
 
+### YouTube
+
+| # | Lección | Incluye |
+|---|---|---|
+| 17 | Cómo recomienda YouTube | Señales que usa, fuentes de tráfico, búsqueda frente a descubrimiento y el **embudo de un video** |
+| 18 | Ideas para videos | Dónde buscar ideas, cola larga, temporadas y un **detector de videos atípicos** |
+| 19 | Títulos y miniaturas | Antes y después, reglas prácticas, pruebas A/B y un **simulador de miniaturas** |
+| 20 | Retención | Los primeros 15 segundos, las formas típicas de la curva y un **lector de la curva de retención** |
+| 21 | Descripción y capítulos | Qué campos pesan, **editor de descripción y capítulos** y JSON-LD de video |
+| 22 | Hacer crecer el canal | Listas, pantallas finales, tarjetas, Shorts, publicaciones y la página del canal |
+| 23 | Medir en YouTube Studio | Métricas clave, un cambio por vez, **¿por qué no despega mi video?** y una lista para publicar |
+
 Además:
 
-- **Plan de 90 días** para un negocio local, un blog o una tienda, con tareas semana a semana.
-- **Laboratorio** con las 11 herramientas en una sola página.
-- **Checklist** de 40 puntos y **glosario** de 70 términos con buscador e índice alfabético.
+- **Plan de 90 días** para un negocio local, un blog, una tienda o un canal de YouTube, con tareas semana a semana.
+- **Laboratorio** con las 17 herramientas en una sola página.
+- **Checklist** de 40 puntos y **glosario** de 92 términos con buscador e índice alfabético.
 - **Buscador** de toda la guía (<kbd>Ctrl</kbd> <kbd>K</kbd>) y progreso de lectura.
 
 El progreso de las lecciones, las listas y las herramientas se guarda solo en el navegador de cada persona: el sitio no tiene servidor ni cuentas.
 
-Cada lección muestra lo que harían tres personajes ficticios: una veterinaria de barrio (negocio local), un blog de afiliados de cafeteras y una tienda online de velas.
+Cada lección muestra lo que harían tres personajes ficticios: una veterinaria de barrio (negocio local), un blog de afiliados de cafeteras y una tienda online de velas. En las lecciones de YouTube, cada uno tiene además su canal.
 
 ## Cómo funciona
 
@@ -76,4 +88,4 @@ En el repositorio: **Settings → Pages → Build and deployment → Deploy from
 
 ## Aviso
 
-Contenido educativo. Los casos y los personajes son ficticios. Las reglas de Google cambian: consulta siempre la [documentación oficial de Google Search Central](https://developers.google.com/search/docs?hl=es).
+Contenido educativo. Los casos y los personajes son ficticios. Las reglas de Google y de YouTube cambian: consulta siempre la [documentación oficial de Google Search Central](https://developers.google.com/search/docs?hl=es) y la [Ayuda de YouTube](https://support.google.com/youtube/?hl=es).

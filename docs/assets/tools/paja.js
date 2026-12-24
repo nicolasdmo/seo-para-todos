@@ -1,5 +1,5 @@
 // Detector de relleno: muletillas, frases larguísimas y párrafos eternos.
-import { $, esc, norm, icon, store, css, fmt, debounce, say } from '../kit.js?v=7dcb6a00';
+import { $, esc, norm, icon, store, css, fmt, debounce, say } from '../kit.js?v=32e0e528';
 
 // [frase normalizada (sin tildes), reemplazo sugerido ('' = quitar)]
 const FILLER = [

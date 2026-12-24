@@ -1,5 +1,5 @@
 // Calculadora de ingresos: afiliados + publicidad, proyectados a 12 meses.
-import { $, esc, icon, store, css, fmt, usd, svg, onWidth, tip, scale, niceTicks } from '../kit.js?v=7dcb6a00';
+import { $, esc, icon, store, css, fmt, usd, svg, onWidth, tip, scale, niceTicks } from '../kit.js?v=32e0e528';
 
 const FIELDS = [
   ['visitas', 'Visitas al mes, hoy', 5000, 0, 200000, 100, ''],

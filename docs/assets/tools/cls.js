@@ -1,5 +1,5 @@
 // Velocidad en cámara lenta: un salto de diseño (CLS) y una foto que tarda (LCP).
-import { $, $$, icon, css, fmt, reduced, sleep } from '../kit.js?v=7dcb6a00';
+import { $, $$, icon, css, fmt, reduced, sleep } from '../kit.js?v=32e0e528';
 
 const AD_H = 220; // alto del anuncio en px (igual que en el CSS)
 // Frames a 0, 1, ... 6 s: cada uno ocupa 1/7 del ancho y su centro marca su segundo

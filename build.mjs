@@ -23,7 +23,7 @@ const ASSET_V = (() => {
   walk(path.join(SRC, 'assets'));
   return h.digest('hex').slice(0, 8);
 })();
-const LESSON_GROUPS = ['Fundamentos', 'Construir tu web', 'Crecer y medir', 'Especialidades'];
+const LESSON_GROUPS = ['Fundamentos', 'Construir tu web', 'Crecer y medir', 'Especialidades', 'YouTube'];
 const WIDE = new Set(['', 'laboratorio', 'plan-90-dias', '404']);
 
 // ---------- Íconos (trazo de 2px, 24×24) ----------
@@ -86,6 +86,9 @@ const ICONS = {
   external: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
   split: '<path d="M6 3v6a6 6 0 0 0 6 6 6 6 0 0 1 6 6M18 3v6a6 6 0 0 1-6 6"/>',
   drop: '<path d="m3 7 6 6 4-4 8 8"/><path d="M15 17h6v-6"/>',
+  video: '<rect x="3" y="10" width="18" height="10.5" rx="2"/><path d="M3.6 10 2.9 7.4a1.6 1.6 0 0 1 1.1-2l13.5-3.6a1.6 1.6 0 0 1 2 1.1l.7 2.6z"/><path d="m7.2 4.6 2.1 4M12.6 3.2l2.1 3.9"/>',
+  image: '<rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m3.5 17.5 5.2-4.6 3.8 3.2 3-2.4 5 3.8"/>',
+  bell: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2H4.5z"/><path d="M10 21h4"/>',
 };
 const icon = (n, cls = 'ico') => `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`;
 
@@ -111,7 +114,7 @@ const TOOLS = [
     art: '<rect x="56" y="8" width="48" height="76" rx="9" class="aw"/><rect x="63" y="20" width="34" height="5" rx="2.5" class="ag"/><rect x="63" y="31" width="34" height="18" rx="3" class="a1"/><rect x="63" y="55" width="34" height="9" rx="4.5" class="a2"/><path d="M114 40v22M108 56l6 6 6-6" class="as"/>' },
   { id: 'arbol', name: '¿Indexar o no indexar?', icon: 'tree', lesson: 'seo-tecnico', desc: 'Responde dos o tres preguntas y te digo si usar index, noindex, canonical, una redirección 301 o robots.txt.',
     art: '<rect x="58" y="10" width="44" height="18" rx="5" class="a1"/><rect x="18" y="58" width="44" height="18" rx="5" class="aw"/><rect x="98" y="58" width="44" height="18" rx="5" class="aw"/><path d="M80 28v14M40 58V42h80v16" class="as"/>' },
-  { id: 'schema', name: 'Generador de datos estructurados', icon: 'code', lesson: 'seo-tecnico', desc: 'Completa un formulario y copia el JSON-LD de tu producto, negocio local, artículo o preguntas frecuentes.',
+  { id: 'schema', name: 'Generador de datos estructurados', icon: 'code', lesson: 'seo-tecnico', desc: 'Completa un formulario y copia el JSON-LD de tu producto, negocio local, artículo, preguntas frecuentes o video.',
     art: '<path d="M40 18c-8 0-8 6-8 12s-6 8-6 8 6 2 6 8 0 12 8 12M120 18c8 0 8 6 8 12s6 8 6 8-6 2-6 8 0 12-8 12" class="as"/><rect x="50" y="26" width="36" height="6" rx="3" class="a1"/><rect x="50" y="40" width="60" height="6" rx="3" class="ag"/><rect x="50" y="54" width="46" height="6" rx="3" class="ag"/>' },
   { id: 'gsc', name: 'Buscador de oportunidades', icon: 'trend', lesson: 'search-console', desc: 'Pega tus datos de Search Console y encuentra las búsquedas a punto de subir y los títulos que nadie cliquea.',
     art: '<path d="M18 16c14 40 40 54 124 58" class="as"/><circle cx="34" cy="40" r="4" class="ag"/><circle cx="52" cy="54" r="4" class="a2"/><circle cx="82" cy="58" r="4" class="ag"/><circle cx="104" cy="64" r="4" class="a1"/><circle cx="118" cy="60" r="4" class="a1"/><path d="M18 78h128" class="as"/>' },
@@ -121,6 +124,19 @@ const TOOLS = [
     art: '<rect x="22" y="58" width="14" height="20" rx="3" class="a1"/><rect x="44" y="50" width="14" height="28" rx="3" class="a1"/><rect x="66" y="42" width="14" height="36" rx="3" class="a1"/><rect x="88" y="32" width="14" height="46" rx="3" class="a1"/><rect x="110" y="20" width="14" height="58" rx="3" class="a1"/><rect x="110" y="20" width="14" height="12" rx="3" class="a2"/><rect x="88" y="32" width="14" height="9" rx="3" class="a2"/>' },
   { id: 'caida', mod: 'arbol', arg: 'caida', name: 'Diagnóstico de una caída', icon: 'drop', lesson: 'actualizaciones-y-penalizaciones', desc: '¿Bajaron tus visitas? Sigue las preguntas y descarta, en orden, las causas más probables.',
     art: '<path d="M16 22l30 10 24-6 22 26 18 4 34 18" class="as"/><circle cx="92" cy="52" r="6" class="a2"/><rect x="16" y="74" width="128" height="4" rx="2" class="ag"/>' },
+  // YouTube
+  { id: 'embudo', yt: 1, name: 'Embudo de un video', icon: 'video', lesson: 'youtube-algoritmo', desc: 'Impresiones, clics y minutos vistos: calcula el tiempo de visualización de un video y descubre qué mejora rinde más.',
+    art: '<rect x="20" y="12" width="120" height="16" rx="5" class="ag"/><rect x="40" y="36" width="80" height="16" rx="5" class="a1"/><rect x="60" y="60" width="40" height="16" rx="5" class="a2"/>' },
+  { id: 'atipicos', yt: 1, name: 'Detector de videos atípicos', icon: 'star', lesson: 'youtube-ideas', desc: 'Pega la lista de videos de un canal y encuentra los que rompieron su promedio: son ideas que ya funcionaron.',
+    art: '<rect x="22" y="52" width="12" height="24" rx="3" class="ag"/><rect x="42" y="46" width="12" height="30" rx="3" class="ag"/><rect x="62" y="14" width="12" height="62" rx="3" class="a2"/><rect x="82" y="50" width="12" height="26" rx="3" class="ag"/><rect x="102" y="44" width="12" height="32" rx="3" class="ag"/><rect x="122" y="28" width="12" height="48" rx="3" class="a1"/><path d="M16 49h128" class="as" stroke-dasharray="4 5"/>' },
+  { id: 'miniatura', yt: 1, name: 'Simulador de miniaturas', icon: 'image', lesson: 'youtube-titulos-miniaturas', desc: 'Sube tu miniatura y escribe el título: mira cómo se ven en el celular, en la búsqueda y entre otros videos.',
+    art: '<rect x="16" y="10" width="92" height="52" rx="6" class="a1"/><rect x="24" y="20" width="42" height="9" rx="3" class="aw"/><rect x="24" y="33" width="28" height="9" rx="3" class="aw"/><circle cx="88" cy="36" r="13" class="a2"/><rect x="85" y="50" width="18" height="7" rx="2" class="ag"/><rect x="16" y="68" width="92" height="6" rx="3" class="ag"/><rect x="16" y="78" width="58" height="5" rx="2.5" class="ag"/><rect x="116" y="10" width="30" height="17" rx="3" class="aw"/><rect x="116" y="32" width="30" height="17" rx="3" class="aw"/><rect x="116" y="54" width="30" height="17" rx="3" class="aw"/>' },
+  { id: 'retencion', yt: 1, name: 'Lector de la curva de retención', icon: 'eye', lesson: 'youtube-retencion', desc: 'Dibuja la curva de tu video o elige un ejemplo: marco dónde se va la gente y qué revisar en cada caída.',
+    art: '<path d="M18 14c8 16 16 20 32 23s46 6 60 16 18 10 32 20v5H18z" class="ag"/><path d="M18 14c8 16 16 20 32 23s46 6 60 16 18 10 32 20" class="as"/><circle cx="110" cy="53" r="5" class="a2"/><path d="M18 78h124" class="as"/>' },
+  { id: 'capitulos', yt: 1, name: 'Editor de descripción y capítulos', icon: 'listcheck', lesson: 'youtube-descripcion-capitulos', desc: 'Escribe la descripción con sus marcas de tiempo: reviso que los capítulos funcionen y te muestro cómo se ven.',
+    art: '<rect x="16" y="12" width="128" height="40" rx="6" class="aw"/><rect x="26" y="22" width="72" height="6" rx="3" class="ag"/><rect x="26" y="34" width="48" height="6" rx="3" class="a1"/><rect x="16" y="64" width="26" height="6" rx="3" class="a2"/><rect x="45" y="64" width="34" height="6" rx="3" class="ag"/><rect x="82" y="64" width="22" height="6" rx="3" class="ag"/><rect x="107" y="64" width="37" height="6" rx="3" class="ag"/><circle cx="42" cy="67" r="5" class="a2"/>' },
+  { id: 'despegue', yt: 1, mod: 'arbol', arg: 'despegue', name: '¿Por qué no despega mi video?', icon: 'help', lesson: 'youtube-studio', desc: 'Responde unas preguntas con tus datos de YouTube Studio y descubre qué cambiar primero: miniatura, inicio o tema.',
+    art: '<rect x="58" y="8" width="44" height="26" rx="7" class="a2"/><path d="M75 15v12l10-6z" class="aw"/><path d="M80 34v10M40 60V48h80v12" class="as"/><rect x="18" y="60" width="44" height="18" rx="5" class="aw"/><rect x="98" y="60" width="44" height="18" rx="5" class="a1"/>' },
 ];
 const toolById = Object.fromEntries(TOOLS.map((t) => [t.id, t]));
 
@@ -214,20 +230,34 @@ function sidebar(cur) {
 }
 
 function lessonIndex(cur) {
+  const plan = bySlug['plan-90-dias'];
   return `<div class="lx">${LESSON_GROUPS.map((g) => {
     const grp = config.groups.find((x) => x.name === g);
-    return `<div class="lx-g"><h3>${esc(g)}</h3><p class="lx-gd">${esc(grp.desc)}</p><ol>${pages.filter((p) => p.group === g).map((p) => `
-      <li><a class="lx-i" href="${href(cur, p)}" data-slug="${p.slug}"><span class="lx-ico">${icon(p.icon || 'doc')}</span><span class="lx-tx"><span class="lx-n">Lección ${p.lesson} · ${p.minutes} min</span><span class="lx-t">${esc(p.nav)}</span><span class="lx-s">${esc(p.summary || '')}</span></span><span class="lx-ok" title="Completada">${icon('check')}</span></a></li>`).join('')}</ol></div>`;
+    // YouTube ocupa una fila entera; su último hueco lleva al plan para canales
+    const wide = g === 'YouTube';
+    const cta = wide && plan ? `
+      <li class="lx-cta"><a href="${href(cur, plan)}#plan-youtube"><span class="lx-ico">${icon('calendar')}</span><span class="lx-tx"><span class="lx-n">Plan de 90 días</span><span class="lx-t">Tu canal, semana a semana</span><span class="lx-s">Qué hacer cada semana, de la primera idea a medir en YouTube Studio.</span></span><span class="lx-go">${icon('arrowR')}</span></a></li>` : '';
+    return `<div class="lx-g${wide ? ' lx-wide' : ''}"><h3>${esc(g)}</h3><p class="lx-gd">${esc(grp.desc)}</p><ol>${pages.filter((p) => p.group === g).map((p) => `
+      <li><a class="lx-i" href="${href(cur, p)}" data-slug="${p.slug}"><span class="lx-ico">${icon(p.icon || 'doc')}</span><span class="lx-tx"><span class="lx-n">Lección ${p.lesson} · ${p.minutes} min</span><span class="lx-t">${esc(p.nav)}</span><span class="lx-s">${esc(p.summary || '')}</span></span><span class="lx-ok" title="Completada">${icon('check')}</span></a></li>`).join('')}${cta}</ol></div>`;
   }).join('')}</div>`;
 }
 
 function toolsGrid(cur, inLab = false) {
   const lab = bySlug.laboratorio;
-  return `<div class="tg">${TOOLS.map((t) => `
+  const card = (t) => `
     <a class="tg-i" href="${inLab ? `#${t.id}` : `${href(cur, lab)}#${t.id}`}">
       <svg class="tg-art" viewBox="0 0 160 90" aria-hidden="true">${t.art}</svg>
       <span class="tg-t">${esc(t.name)}</span><span class="tg-d">${esc(t.desc)}</span>
-    </a>`).join('')}</div>`;
+    </a>`;
+  // Dos grupos. La celda de título (y el enlace final) completan filas de 4 y de 2 columnas.
+  const groups = [
+    ['search', 'Tu web y Google', 'Para elegir qué escribir, ordenar la web, revisar la parte técnica y medir.', TOOLS.filter((t) => !t.yt)],
+    ['video', 'YouTube', 'Para encontrar ideas, probar miniaturas y entender tus estadísticas.', TOOLS.filter((t) => t.yt)],
+  ];
+  return groups.map(([ic, name, desc, list], i) => `<div class="tg">
+    <div class="tg-h"><span class="tg-hi">${icon(ic)}</span><h3>${esc(name)}</h3><p>${esc(desc)}</p><span class="tg-n">${list.length} herramientas</span></div>${list.map(card).join('')}${!inLab && i === groups.length - 1 ? `
+    <a class="tg-i tg-all" href="${href(cur, lab)}"><span class="tg-go">${icon('arrowR')}</span><span class="tg-t">Abrir el laboratorio</span><span class="tg-d">Las ${TOOLS.length} herramientas en una sola página, con un índice para saltar de una a otra.</span></a>` : ''}
+  </div>`).join('');
 }
 
 function labTools(cur) {
@@ -299,7 +329,7 @@ function render(p, i) {
     .replace('<!--LESSON_INDEX-->', lessonIndex(p))
     .replace('<!--TOOLS_GRID-->', toolsGrid(p, p.slug === 'laboratorio'))
     .replace('<!--LAB_TOOLS-->', labTools(p))
-    .replace('<!--LAB_NAV-->', `<nav class="lab-nav" aria-label="Herramientas"><p class="lab-nk">Herramientas</p><ol>${TOOLS.map((t) => `<li><a href="#${t.id}"><span class="ln-i">${icon(t.icon)}</span><span>${esc(t.name)}</span></a></li>`).join('')}</ol></nav>`);
+    .replace('<!--LAB_NAV-->', `<nav class="lab-nav" aria-label="Herramientas"><div class="ln-w">${[['ln-web', 'Tu web y Google', TOOLS.filter((t) => !t.yt)], ['ln-yt', 'YouTube', TOOLS.filter((t) => t.yt)]].map(([id, name, list]) => `<p class="lab-nk" id="${id}">${name}</p><ol aria-labelledby="${id}">${list.map((t) => `<li><a href="#${t.id}"><span class="ln-i">${icon(t.icon)}</span><span>${esc(t.name)}</span></a></li>`).join('')}</ol>`).join('')}</div></nav>`);
   const nav = [['laboratorio', 'Laboratorio'], ['plan-90-dias', 'Plan de 90 días'], ['glosario', 'Glosario'], ['checklist', 'Checklist']]
     .map(([s, t]) => `<a href="${b}${s}/"${p.slug === s ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   const firstLesson = pages.find((x) => x.lesson === 1);
@@ -359,7 +389,7 @@ ${sprite}
     <div class="f-brand"><a class="brand" href="${b || './'}">SEO para todos</a><p>${esc(config.tagline)}.</p><p class="f-small">Contenido educativo y gratuito. Los personajes, sitios y cifras de los ejemplos son ficticios. Las reglas de los buscadores cambian: consulta siempre la documentación oficial.</p></div>
     <div><p class="f-t">Empieza</p><ul><li><a href="${href(p, firstLesson)}">Lección 1: ${esc(firstLesson.nav)}</a></li><li><a href="${b}plan-90-dias/">Plan de 90 días</a></li><li><a href="${b}checklist/">Checklist SEO</a></li><li><a href="${b}glosario/">Glosario</a></li></ul></div>
     <div><p class="f-t">Laboratorio</p><ul>${TOOLS.slice(0, 6).map((t) => `<li><a href="${b}laboratorio/#${t.id}">${esc(t.name)}</a></li>`).join('')}<li><a href="${b}laboratorio/">Ver las ${counts.tools} herramientas</a></li></ul></div>
-    <div><p class="f-t">Fuentes oficiales</p><ul><li><a href="https://developers.google.com/search/docs?hl=es" rel="noopener">Google Search Central</a></li><li><a href="https://search.google.com/search-console" rel="noopener">Google Search Console</a></li><li><a href="https://pagespeed.web.dev/" rel="noopener">PageSpeed Insights</a></li><li><a href="https://status.search.google.com/" rel="noopener">Estado de la Búsqueda de Google</a></li></ul></div>
+    <div><p class="f-t">Fuentes oficiales</p><ul><li><a href="https://developers.google.com/search/docs?hl=es" rel="noopener">Google Search Central</a></li><li><a href="https://search.google.com/search-console" rel="noopener">Google Search Console</a></li><li><a href="https://pagespeed.web.dev/" rel="noopener">PageSpeed Insights</a></li><li><a href="https://status.search.google.com/" rel="noopener">Estado de la Búsqueda de Google</a></li><li><a href="https://support.google.com/youtube/?hl=es" rel="noopener">Ayuda de YouTube</a></li></ul></div>
   </div>
 </footer>
 <div class="pal" id="pal" hidden>

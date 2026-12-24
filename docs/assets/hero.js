@@ -1,6 +1,6 @@
 // Portada: simulación de un buscador donde "tu web" sube del puesto 6 al 1.
 // Datos inventados. Con "reducir movimiento" se muestra directamente el estado final.
-import { $, $$, esc, fmt, reduced } from './kit.js?v=7dcb6a00';
+import { $, $$, esc, fmt, reduced } from './kit.js?v=32e0e528';
 
 const CASES = [
   {

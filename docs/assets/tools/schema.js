@@ -1,5 +1,5 @@
 // Generador de datos estructurados (JSON-LD) para producto, negocio local, artículo y preguntas frecuentes.
-import { $, $$, esc, icon, store, css, copyButton } from '../kit.js?v=7dcb6a00';
+import { $, $$, esc, icon, store, css, copyButton } from '../kit.js?v=32e0e528';
 
 const TYPES = {
   producto: {
@@ -30,9 +30,27 @@ const TYPES = {
     ],
   },
   faq: { n: 'Preguntas frecuentes', i: 'help', f: [] },
+  video: {
+    n: 'Video', i: 'video',
+    f: [
+      ['name', 'Título del video', 'Cómo limpiar una cafetera italiana sin dañarla', 1], ['description', 'Descripción', 'Paso a paso para limpiar una cafetera italiana de aluminio o de acero, y los tres errores que la arruinan.'],
+      ['thumbnail', 'URL de la miniatura', 'https://cafeterasencasa.com/img/limpiar-cafetera-video.jpg', 1], ['uploaded', 'Fecha de publicación', '2026-11-03', 1, 'date'], ['duration', 'Duración (9:12 o 1:05:30)', '9:12'],
+      ['embed', 'URL para insertar el video', 'https://www.youtube.com/embed/ID_DEL_VIDEO', 1], ['content', 'URL del archivo, si está en tu servidor', ''],
+    ],
+  },
 };
 // Campos cortos: van de a dos por fila
-const HALF = new Set(['brand', 'sku', 'price', 'currency', 'rating', 'reviews', 'city', 'region', 'postal', 'country', 'phone', 'author', 'publisher', 'published', 'modified']);
+const HALF = new Set(['brand', 'sku', 'price', 'currency', 'rating', 'reviews', 'city', 'region', 'postal', 'country', 'phone', 'author', 'publisher', 'published', 'modified', 'uploaded', 'duration']);
+// "9:12" → "PT9M12S"
+function isoDur(s) {
+  const p = String(s).trim().split(':');
+  if (!p[0] || p.length > 3 || p.some((x) => !/^\d+$/.test(x.trim()))) return '';
+  const n = p.map(Number);
+  const t = n.length === 3 ? n[0] * 3600 + n[1] * 60 + n[2] : n.length === 2 ? n[0] * 60 + n[1] : n[0] * 60;
+  if (!t) return '';
+  const H = Math.floor(t / 3600), M = Math.floor((t % 3600) / 60), S = t % 60;
+  return `PT${H ? `${H}H` : ''}${M ? `${M}M` : ''}${S ? `${S}S` : ''}`;
+}
 const FAQ_EX = [
   ['¿Cuánto dura una vela de soja de 200 g?', 'Alrededor de 40 horas si la apagas cuando la cera derretida llega al borde del frasco.'],
   ['¿Hacen envíos a todo el país?', 'Sí. Enviamos por correo a todo el país y el envío es gratis en compras desde dos velas.'],
@@ -129,6 +147,17 @@ export default function schema(root, { arg }) {
       if (!v('author')) warn.push(['no', 'Falta el autor: ayuda a mostrar quién está detrás del contenido.']);
       if (v('modified') && v('published') && v('modified') < v('published')) warn.push(['no', 'La fecha de actualización es anterior a la de publicación.']);
       warn.push(['tip', 'Actualiza «dateModified» solo cuando cambies el contenido de verdad, no para aparentar frescura.']);
+    } else if (type === 'video') {
+      const dur = isoDur(v('duration'));
+      data = { '@context': 'https://schema.org', '@type': 'VideoObject', name: v('name'), description: v('description') || undefined, thumbnailUrl: v('thumbnail') ? [v('thumbnail')] : undefined, uploadDate: v('uploaded') || undefined, duration: dur || undefined, embedUrl: v('embed') || undefined, contentUrl: v('content') || undefined };
+      if (!v('name')) warn.push(['no', 'Falta el título del video.']);
+      if (!v('thumbnail')) warn.push(['no', 'Falta la miniatura: Google la necesita para mostrar el video.']);
+      if (!v('uploaded')) warn.push(['no', 'Falta la fecha de publicación: es obligatoria.']);
+      if (v('duration') && !dur) warn.push(['no', 'Escribe la duración como minutos y segundos (9:12) o como horas, minutos y segundos (1:05:30).']);
+      if (!v('embed') && !v('content')) warn.push(['no', 'Indica la URL para insertar el video o la del archivo: así Google puede llegar a él.']);
+      if (/youtube\.com\/watch|youtu\.be\//i.test(v('embed'))) warn.push(['no', 'Para insertar, usa la dirección que empieza con youtube.com/embed/, no la que usas para mirar el video.']);
+      warn.push(['tip', 'Úsalo en la página de tu web donde el video es lo principal, no en todas las páginas donde aparece.']);
+      warn.push(['tip', 'Si el video está en YouTube y tiene capítulos, Google puede mostrarlos como momentos clave sin que agregues nada más.']);
     } else {
       const items = faq.filter(([q, a]) => q.trim() && a.trim());
       data = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q.trim(), acceptedAnswer: { '@type': 'Answer', text: a.trim() } })) };

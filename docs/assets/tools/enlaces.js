@@ -1,5 +1,5 @@
 // Laboratorio de enlaces: PageRank en vivo sobre una web de 6 páginas.
-import { $, $$, esc, icon, css, svg, onWidth, reduced, say, fmt, tween } from '../kit.js?v=7dcb6a00';
+import { $, $$, esc, icon, css, svg, onWidth, reduced, say, fmt, tween } from '../kit.js?v=32e0e528';
 
 const BASE = [
   { id: 'ini', n: 'Inicio', x: 0.5, y: 0.13 },

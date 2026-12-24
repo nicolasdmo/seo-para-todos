@@ -1,18 +1,19 @@
-<!--{"slug":"plan-90-dias","nav":"Plan de 90 días","group":"Empezar","icon":"calendar","h1":"Plan de 90 días","title":"Plan SEO de 90 días: qué hacer semana a semana","description":"Un plan SEO de 90 días con tareas semana a semana para un negocio local, un blog o una tienda online. Marca tu avance: se guarda en tu navegador.","summary":"Tareas semana a semana para un negocio local, un blog o una tienda."}-->
+<!--{"slug":"plan-90-dias","nav":"Plan de 90 días","group":"Empezar","icon":"calendar","h1":"Plan de 90 días","title":"Plan SEO de 90 días: qué hacer semana a semana","description":"Un plan SEO de 90 días, semana a semana, para un negocio local, un blog, una tienda online o un canal de YouTube. Tu avance se guarda en tu navegador.","summary":"Tareas semana a semana para un negocio local, un blog, una tienda o un canal de YouTube."}-->
 <h1>Plan de 90 días</h1>
-<p class="lead">Elige el tipo de web que tienes y sigue las tareas en orden. Cada una lleva a la lección que la explica. Marca lo que vayas haciendo: tu avance se guarda en este navegador.</p>
+<p class="lead">Elige qué tienes, una web o un canal de YouTube, y sigue las tareas en orden. Cada una lleva a la lección que la explica. Marca lo que vayas haciendo: tu avance se guarda en este navegador.</p>
 
 <div class="plan-intro">
-  <div class="pi"><span class="big">{{i:user}}</span><div><h3>Elige tu perfil</h3><p>Un negocio con local, un blog o una tienda: las prioridades cambian mucho.</p></div></div>
+  <div class="pi"><span class="big">{{i:user}}</span><div><h3>Elige tu perfil</h3><p>Un negocio con local, un blog, una tienda o un canal de YouTube: las prioridades cambian mucho.</p></div></div>
   <div class="pi"><span class="big">{{i:clock}}</span><div><h3>De 4 a 6 horas por semana</h3><p>Un ritmo realista si lo haces junto a tu trabajo de todos los días.</p></div></div>
   <div class="pi"><span class="big">{{i:trend}}</span><div><h3>Paciencia al principio</h3><p>El SEO arranca lento. Lo que hagas ahora rinde durante años.</p></div></div>
 </div>
 
 <div class="plan" data-tabs="plan">
-  <div class="tabs" role="tablist" aria-label="Tipo de web">
+  <div class="tabs" role="tablist" aria-label="Tipo de proyecto">
     <button type="button" role="tab" id="tab-local" aria-controls="plan-local">{{p:ana}}Negocio local</button>
     <button type="button" role="tab" id="tab-blog" aria-controls="plan-blog">{{p:martin}}Blog o web de contenidos</button>
     <button type="button" role="tab" id="tab-tienda" aria-controls="plan-tienda">{{p:sofia}}Tienda online</button>
+    <button type="button" role="tab" id="tab-youtube" aria-controls="plan-youtube">{{i:video}}Canal de YouTube</button>
   </div>
 
   <section class="plan-p" role="tabpanel" id="plan-local" aria-labelledby="tab-local" data-checklist="plan-local">
@@ -119,10 +120,44 @@
         </ul></li>
     </ol>
   </section>
+  <section class="plan-p" role="tabpanel" id="plan-youtube" aria-labelledby="tab-youtube" data-checklist="plan-youtube">
+    <div class="plan-who"><span class="avatar">{{p:martin}}</span><p><strong>Como Martín</strong>, que además de su blog abrió el canal «Cafeteras en Casa». En YouTube compite por la atención de la gente: la prioridad es elegir bien qué grabar y lograr que elijan y miren sus videos.</p></div>
+    <div class="progreso"><p><span data-cl-txt></span><span class="row"><button type="button" class="btn btn-s" data-cl-print>{{i:doc}}Imprimir</button><button type="button" class="btn btn-s" data-cl-reset>{{i:undo}}Empezar de nuevo</button></span></p><div class="meter" data-cl-meter><i></i></div></div>
+    <ol class="fases">
+      <li class="fase"><div class="f-h"><span class="f-w">{{i:calendar}}Semanas 1 y 2</span><h3>Canal y tema</h3><p>Que se entienda de qué trata tu canal y para quién es.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" id="yc01"><span><span>Define para quién es tu canal y qué le resuelves</span><small>Una persona concreta, no «todo el que le guste el café». <a href="{{base}}youtube-ideas/">Lección: ideas para videos</a></small></span></label></li>
+          <li><label><input type="checkbox" id="yc02"><span><span>Completa la página del canal: banner, foto, descripción y enlaces</span><small>Que el tema se entienda también desde el celular. <a href="{{base}}youtube-crecer-canal/">Lección: hacer crecer el canal</a></small></span></label></li>
+          <li><label><input type="checkbox" id="yc03"><span><span>Verifica tu cuenta con un teléfono</span><small>Entre otras cosas, te permite subir miniaturas propias.</small></span></label></li>
+          <li><label><input type="checkbox" id="yc04"><span><span>Arma una lista de 20 ideas con demanda</span><small>Autocompletado, preguntas de Google y comentarios de otros canales. <a href="{{base}}youtube-ideas/">Lección: ideas para videos</a></small></span></label></li>
+        </ul></li>
+      <li class="fase"><div class="f-h"><span class="f-w">{{i:calendar}}Semanas 3 y 4</span><h3>Primeros videos</h3><p>Respuestas a búsquedas concretas de tu tema.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" id="yc05"><span><span>Graba tres videos que respondan búsquedas concretas</span><small>Para un canal nuevo, la búsqueda es la puerta de entrada. <a href="{{base}}youtube-algoritmo/">Lección: cómo recomienda YouTube</a></small></span></label></li>
+          <li><label><input type="checkbox" id="yc06"><span><span>Diseña dos miniaturas por video y quédate con la mejor</span><small>Compáralas en el <a href="{{base}}laboratorio/#miniatura">simulador de miniaturas</a>.</small></span></label></li>
+          <li><label><input type="checkbox" id="yc07"><span><span>Empieza cada video confirmando lo que promete</span><small>Sin presentaciones largas ni pedidos antes de dar algo. <a href="{{base}}youtube-retencion/">Lección: retención</a></small></span></label></li>
+          <li><label><input type="checkbox" id="yc08"><span><span>Escribe la descripción y los capítulos de cada video</span><small>Revísalos con el <a href="{{base}}laboratorio/#capitulos">editor de capítulos</a>.</small></span></label></li>
+        </ul></li>
+      <li class="fase"><div class="f-h"><span class="f-w">{{i:calendar}}Mes 2</span><h3>Conectar los videos</h3><p>Que cada vista lleve a la siguiente.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" id="yc09"><span><span>Agrupa tus videos en listas de reproducción por tema</span><small><a href="{{base}}youtube-crecer-canal/">Lección: hacer crecer el canal</a></small></span></label></li>
+          <li><label><input type="checkbox" id="yc10"><span><span>Pon en cada pantalla final el siguiente video lógico</span><small>Uno bien elegido rinde más que cuatro elementos que compiten.</small></span></label></li>
+          <li><label><input type="checkbox" id="yc11"><span><span>Saca tres Shorts de cada video largo</span><small>Y vincula cada Short con su video largo.</small></span></label></li>
+          <li><label><input type="checkbox" id="yc12"><span><span>Responde los comentarios y anota las preguntas que se repiten</span><small>Cada pregunta repetida es un video posible.</small></span></label></li>
+        </ul></li>
+      <li class="fase"><div class="f-h"><span class="f-w">{{i:calendar}}Mes 3</span><h3>Medir y ajustar</h3><p>Mira qué funciona y haz más de eso.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" id="yc13"><span><span>Ordena tus videos por vistas y busca qué tienen en común los mejores</span><small><a href="{{base}}youtube-studio/">Lección: medir en YouTube Studio</a></small></span></label></li>
+          <li><label><input type="checkbox" id="yc14"><span><span>Revisa el CTR y la retención de cada video nuevo</span><small>Compáralos con el promedio de tu canal, no con otros canales.</small></span></label></li>
+          <li><label><input type="checkbox" id="yc15"><span><span>Cambia la miniatura del video con más impresiones y menos clics</span><small>Una sola cosa por vez, y espera alrededor de una semana.</small></span></label></li>
+          <li><label><input type="checkbox" id="yc16"><span><span>Si un video no despega, busca la causa paso a paso</span><small>Usa el <a href="{{base}}laboratorio/#despegue">diagnóstico de videos</a>.</small></span></label></li>
+        </ul></li>
+    </ol>
+  </section>
 </div>
 
 <div class="callout ojo plan-exp"><span class="etq">Qué puedes esperar</span>
-<p>Un negocio local con una ficha bien hecha puede notar más llamadas en pocas semanas. Un blog nuevo suele tardar entre tres y seis meses en recibir visitas constantes desde Google. Una tienda que ya tiene historia puede mejorar rápido con solo ordenar categorías y filtros. Son tiempos orientativos: dependen mucho de la competencia de cada tema.</p></div>
+<p>Un negocio local con una ficha bien hecha puede notar más llamadas en pocas semanas. Un blog nuevo suele tardar entre tres y seis meses en recibir visitas constantes desde Google. Una tienda que ya tiene historia puede mejorar rápido con solo ordenar categorías y filtros. Un canal de YouTube nuevo suele necesitar varios meses, y bastantes videos, hasta encontrar el formato que funciona. Son tiempos orientativos: dependen mucho de la competencia de cada tema.</p></div>
 
 <h2>Después del día 90</h2>
 <div class="cards">

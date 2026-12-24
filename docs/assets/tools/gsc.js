@@ -1,5 +1,5 @@
 // Buscador de oportunidades en los datos de Search Console. Todo se procesa en el navegador.
-import { $, esc, norm, icon, css, fmt, pct, svg, onWidth, tip, scale, say } from '../kit.js?v=7dcb6a00';
+import { $, esc, norm, icon, css, fmt, pct, svg, onWidth, tip, scale, say } from '../kit.js?v=32e0e528';
 
 // Datos de ejemplo (ficticios): consultas de la tienda de Sofía
 const EXAMPLE = [

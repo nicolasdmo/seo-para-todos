@@ -1,5 +1,5 @@
 // SEO para todos: núcleo del sitio (módulo ES, sin dependencias)
-import { $, $$, esc, norm, icon, store, tip, reduced } from './kit.js?v=7dcb6a00';
+import { $, $$, esc, norm, icon, store, tip, reduced } from './kit.js?v=32e0e528';
 
 const ROOT = new URL('../', import.meta.url);
 const body = document.body;
@@ -218,8 +218,9 @@ $$('[data-tabs]').forEach((wrap) => {
       if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
     });
   });
+  const pedida = tabs.find((t) => location.hash === `#${t.getAttribute('aria-controls')}`);
   const saved = document.getElementById(store.get(key, ''));
-  select(tabs.includes(saved) ? saved : tabs[0]);
+  select(pedida || (tabs.includes(saved) ? saved : tabs[0]));
 });
 
 /* ---------- Glosario: buscador e índice alfabético ---------- */
@@ -264,7 +265,7 @@ const PLURAL = { Lección: 'Lecciones', Herramienta: 'Herramientas', Glosario: '
 async function loadIndex() {
   if (idx) return idx;
   try {
-    const r = await fetch(new URL('search.json?v=7dcb6a00', ROOT));
+    const r = await fetch(new URL('search.json?v=32e0e528', ROOT));
     idx = await r.json();
     idx.forEach((it) => { it.nt = norm(it.t); it.ns = norm(it.s); it.nd = norm(it.d); });
   } catch { idx = []; }
@@ -412,7 +413,7 @@ const toolEls = $$('[data-tool]');
 if (toolEls.length) {
   Promise.allSettled(toolEls.map(async (el) => {
     try {
-      const mod = await import(`./tools/${el.dataset.tool}.js?v=7dcb6a00`);
+      const mod = await import(`./tools/${el.dataset.tool}.js?v=32e0e528`);
       el.replaceChildren();
       await mod.default(el, { arg: el.dataset.arg || '', toast });
       el.classList.add('listo');
@@ -428,7 +429,7 @@ if (toolEls.length) {
 
 /* ---------- Portada ---------- */
 const hero = $('#hero-sim');
-if (hero) import('./hero.js?v=7dcb6a00').then((m) => m.default(hero)).catch((err) => console.error(err));
+if (hero) import('./hero.js?v=32e0e528').then((m) => m.default(hero)).catch((err) => console.error(err));
 
 /* ---------- Gráficos que se dibujan al aparecer ---------- */
 const reveals = $$('[data-reveal]');

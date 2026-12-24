@@ -1,75 +1,208 @@
-<!--{"slug":"","nav":"Inicio","group":"Empezar","title":"SEO para todos: guía práctica de SEO en español","description":"Aprende SEO desde cero con ejemplos y casos reales: palabras clave, contenido, SEO técnico, enlaces, Search Console e IA. Gratis y sin tecnicismos."}-->
+<!--{"slug":"","nav":"Inicio","group":"Empezar","title":"SEO para todos: guía práctica de SEO en español","description":"Aprende SEO gratis: {{n.lessons}} lecciones con ejemplos reales, {{n.tools}} herramientas interactivas, checklist, plan de 90 días y glosario. Sin registro."}-->
 <section class="hero">
-  <h1>Aparece en Google <em>sin pagar anuncios</em>.</h1>
-  <p class="lead">Una guía de SEO en español, explicada para cualquier persona: dueños de negocios, emprendedores, redactores y curiosos. Con ejemplos concretos, casos de uso y herramientas para practicar.</p>
-  <div class="botones">
-    <a class="btn primario" href="intencion-de-busqueda/">Empezar por la lección 1 →</a>
-    <a class="btn" href="checklist/">Ir a la checklist</a>
+  <div class="hero-g">
+    <div class="hero-tx">
+      <p class="hero-k"><span class="dot"></span>Guía gratuita en español, sin registro</p>
+      <h1>Aparece en Google sin pagar anuncios</h1>
+      <p class="lead">Aprende SEO desde cero con {{n.lessons}} lecciones claras, ejemplos de negocios como el tuyo y {{n.tools}} herramientas para practicar en el navegador.</p>
+      <div class="botones">
+        <a class="btn btn-p" id="cta-start" href="{{base}}intencion-de-busqueda/"><span>Empezar por la lección 1</span>{{i:arrowR}}</a>
+        <a class="btn" href="{{base}}laboratorio/">{{i:flask}}<span>Abrir el laboratorio</span></a>
+      </div>
+      <div class="prog-home" id="prog-home"><div class="meter" data-prog-meter><i></i></div><span><b data-prog-n>0</b> de {{n.lessons}} lecciones completadas</span></div>
+    </div>
+
+    <div class="hero-art">
+      <figure class="win" id="hero-sim">
+        <div class="win-top" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="win-addr">buscador.example/search</span></div>
+        <div class="win-b">
+          <div class="sbar">{{i:search}}<span class="sq" id="hs-q">veterinaria en rosario abierta domingo</span><span class="caret" hidden></span></div>
+          <div class="vtabs" aria-hidden="true"><span class="on">Todo</span><span>Mapas</span><span>Imágenes</span><span>Noticias</span></div>
+          <ol class="rs" id="hs-r" style="--n:6">
+            <li class="r me" style="--i:0"><span class="r-s"><span class="r-f">V</span><span class="r-n">Veterinaria Patitas</span><span class="r-p">› guardia-domingos</span></span><span class="r-t">Veterinaria Patitas · Guardia los domingos en Rosario</span><span class="r-d">Abierto domingos y feriados de 9 a 21 h. Pide turno por WhatsApp en un minuto.</span><span class="me-tag">Tu web</span></li>
+            <li class="r" style="--i:1"><span class="r-s"><span class="r-f">G</span><span class="r-n">Guía Mascotas</span><span class="r-p">› rosario › abiertas-hoy</span></span><span class="r-t">Veterinarias abiertas hoy en Rosario: lista completa</span><span class="r-d">Direcciones, teléfonos y horarios de clínicas de toda la ciudad.</span></li>
+            <li class="r" style="--i:2"><span class="r-s"><span class="r-f">C</span><span class="r-n">Clínica del Parque</span><span class="r-p">› contacto</span></span><span class="r-t">Clínica del Parque · Atención de lunes a sábado</span><span class="r-d">Consultas, vacunas y cirugías. Sacá turno online.</span></li>
+            <li class="r" style="--i:3"><span class="r-s"><span class="r-f">F</span><span class="r-n">Foro Animal</span><span class="r-p">› preguntas › urgencias</span></span><span class="r-t">¿Alguna veterinaria abierta el domingo en Rosario?</span><span class="r-d">Respuestas de vecinos con recomendaciones de guardias.</span></li>
+            <li class="r" style="--i:4"><span class="r-s"><span class="r-f">D</span><span class="r-n">Diario de la Ciudad</span><span class="r-p">› servicios</span></span><span class="r-t">Farmacias y veterinarias de turno este fin de semana</span><span class="r-d">Actualizado cada viernes con los turnos de guardia.</span></li>
+            <li class="r" style="--i:5"><span class="r-s"><span class="r-f">M</span><span class="r-n">Mundo Mascota</span><span class="r-p">› blog</span></span><span class="r-t">Qué hacer si tu mascota se enferma un domingo</span><span class="r-d">Síntomas de alarma y cuándo conviene ir a una guardia.</span></li>
+          </ol>
+        </div>
+        <figcaption class="sr" id="hs-live" aria-live="polite">Simulación: la web de Ana pasa del puesto 6 al 1 para «veterinaria en rosario abierta domingo».</figcaption>
+      </figure>
+      <div class="hero-low">
+        <div class="hs-ctl" role="group" aria-label="Elegir el caso de la simulación">
+          <span class="hs-l">Ver el caso de</span>
+          <button type="button" class="chip" data-case="0" aria-pressed="true">{{p:ana}}Ana</button>
+          <button type="button" class="chip" data-case="1" aria-pressed="false">{{p:martin}}Martín</button>
+          <button type="button" class="chip" data-case="2" aria-pressed="false">{{p:sofia}}Sofía</button>
+          <button type="button" class="chip hs-re" aria-label="Repetir la animación">{{i:replay}}</button>
+        </div>
+        <div class="mcard" aria-hidden="true">
+          <div class="m-row">
+            <div><p class="m-l">Clics al mes</p><p class="m-v up" id="hs-clicks">410</p></div>
+            <div><p class="m-l">Posición media</p><p class="m-v" id="hs-pos">1,2</p></div>
+          </div>
+          <svg class="spark" id="hs-spark" viewBox="0 0 220 40" preserveAspectRatio="none"><path class="sa" d=""/><path class="sl" d="" vector-effect="non-scaling-stroke"/></svg>
+          <p class="m-n">Simulación con datos inventados</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<div class="stats">
-  <div class="stat"><strong>12</strong><span>lecciones cortas, de lo básico a lo avanzado</span></div>
-  <div class="stat"><strong>3</strong><span>personajes con casos reales en cada tema</span></div>
-  <div class="stat"><strong>0 €</strong><span>todas las herramientas básicas son gratuitas</span></div>
-</div>
+<section class="band b-figs" aria-label="La guía en cifras">
+  <div class="figs">
+    <div class="fig"><strong>{{n.lessons}}</strong><span>lecciones con ejemplos, casos y un resumen final</span></div>
+    <div class="fig"><strong>{{n.tools}}</strong><span>herramientas interactivas que funcionan en tu navegador</span></div>
+    <div class="fig"><strong>{{n.terms}}</strong><span>términos de SEO explicados en una frase</span></div>
+    <div class="fig"><strong>90</strong><span>días de plan, semana a semana, para aplicarlo</span></div>
+  </div>
+</section>
 
-<h2>¿Qué es el SEO?</h2>
-<p><strong>SEO</strong> significa <em>Search Engine Optimization</em>: optimización para motores de búsqueda. Es el conjunto de cosas que haces para que tu web aparezca entre los primeros resultados cuando alguien busca algo en Google (o en Bing, YouTube o un buscador con inteligencia artificial).</p>
-<p>Piensa en Google como un bibliotecario gigante. Cada vez que alguien hace una pregunta, el bibliotecario elige qué libros recomendar primero. El SEO consiste en escribir el mejor libro sobre ese tema <strong>y</strong> ponerle una tapa, un índice y un título que el bibliotecario entienda.</p>
+<section class="band" id="que-es">
+  <div class="in two">
+    <div class="two-tx">
+      <h2>¿Qué es el SEO?</h2>
+      <p class="big-p">SEO son las siglas de <em>Search Engine Optimization</em>, optimización para buscadores. Es todo lo que haces para que tu web aparezca cuando alguien busca en Google lo que tú ofreces.</p>
+      <p>Piensa en Google como un bibliotecario con millones de libros. Cuando alguien pregunta algo, recomienda los que mejor responden. El SEO consiste en escribir el mejor libro sobre tu tema y ponérselo fácil al bibliotecario para que lo encuentre y lo entienda.</p>
+      <ul class="ticks">
+        <li>No pagas por cada visita: los clics desde los resultados orgánicos son gratis.</li>
+        <li>Te encuentran justo cuando te necesitan, no cuando estaban mirando otra cosa.</li>
+        <li>Una buena página sigue trayendo visitas durante meses o años.</li>
+      </ul>
+    </div>
+    <figure class="anat">
+      <p class="an-k">{{i:money}}Anuncios: pagas por cada clic</p>
+      <div class="serp"><span class="serp-tag">Patrocinado</span><div class="serp-site"><span class="fav">T</span><span>Tienda Grande<small>tiendagrande.example › velas</small></span></div><span class="serp-title">Velas aromáticas al mejor precio · Compra hoy</span><p class="serp-desc">Miles de productos con envío en 24 h. Paga en cuotas.</p></div>
+      <p class="an-k">{{i:search}}Resultados orgánicos: aquí trabaja el SEO</p>
+      <div class="serp"><div class="serp-site"><span class="fav">V</span><span>Velas del Sur<small>velasdelsur.com › velas-aromaticas</small></span></div><span class="serp-title">Velas aromáticas de soja hechas a mano · 24 aromas</span><p class="serp-desc">Elige tu aroma, mira cuánto dura cada vela y recíbela en casa.</p></div>
+      <div class="serp"><div class="serp-site"><span class="fav">H</span><span>Hacelo Vos<small>hacelovos.example › tutoriales</small></span></div><span class="serp-title">Cómo elegir una vela aromática que dure más</span><p class="serp-desc">Cera, mecha y tamaño: lo que cambia la duración y el aroma.</p></div>
+      <figcaption class="fuente">Ejemplo ilustrativo. Las webs y los textos son inventados.</figcaption>
+    </figure>
+  </div>
+</section>
 
-<p>En una página de resultados hay dos tipos de enlaces:</p>
-<div class="serp">
-  <span class="serp-tag ad">Patrocinado</span>
-  <div class="serp-site"><span class="fav">T</span><div>tiendacafe.com<small>https://www.tiendacafe.com</small></div></div>
-  <span class="serp-title">Cafeteras con 30 % de descuento | Envío gratis</span>
-  <p class="serp-desc">Resultado pagado: el anunciante paga cada vez que alguien hace clic. Si deja de pagar, desaparece.</p>
-</div>
-<div class="serp">
-  <div class="serp-site"><span class="fav">C</span><div>cafeterasencasa.com<small>https://cafeterasencasa.com › italianas</small></div></div>
-  <span class="serp-title">Cafetera italiana: cómo elegirla y las 7 mejores de 2026</span>
-  <p class="serp-desc">Resultado orgánico: nadie paga por el clic. Está ahí porque Google cree que es la mejor respuesta. Esto es lo que trabaja el SEO.</p>
-</div>
+<section class="band b-panel" id="como-funciona">
+  <div class="in">
+    <div class="band-h"><h2>Cómo funciona un buscador</h2><p>Antes de mostrar tu web, Google tiene que encontrarla, guardarla y decidir en qué lugar ponerla. Todo el SEO trabaja sobre estos tres pasos.</p></div>
+    <div class="pasos3">
+      <div class="p3">
+        <svg class="dg crawl" viewBox="0 0 240 160" aria-hidden="true">
+          <path class="e" d="M35 33 120 25 205 33 205 125 120 133 35 125Z M35 33 205 125 M120 25 120 133"/>
+          <g class="pg"><rect class="nd" x="20" y="14" width="30" height="38" rx="5"/><rect class="nl" x="26" y="22" width="18" height="4" rx="2"/><rect class="nl" x="26" y="30" width="14" height="3" rx="1.5"/></g>
+          <g class="pg" style="animation-delay:1s"><rect class="nd" x="105" y="6" width="30" height="38" rx="5"/><rect class="nl" x="111" y="14" width="18" height="4" rx="2"/><rect class="nl" x="111" y="22" width="14" height="3" rx="1.5"/></g>
+          <g class="pg" style="animation-delay:2s"><rect class="nd" x="190" y="14" width="30" height="38" rx="5"/><rect class="nl" x="196" y="22" width="18" height="4" rx="2"/><rect class="nl" x="196" y="30" width="14" height="3" rx="1.5"/></g>
+          <g class="pg" style="animation-delay:3s"><rect class="nd" x="190" y="106" width="30" height="38" rx="5"/><rect class="nl" x="196" y="114" width="18" height="4" rx="2"/><rect class="nl" x="196" y="122" width="14" height="3" rx="1.5"/></g>
+          <g class="pg" style="animation-delay:4s"><rect class="nd" x="105" y="114" width="30" height="38" rx="5"/><rect class="nl" x="111" y="122" width="18" height="4" rx="2"/><rect class="nl" x="111" y="130" width="14" height="3" rx="1.5"/></g>
+          <g class="pg" style="animation-delay:5s"><rect class="nd" x="20" y="106" width="30" height="38" rx="5"/><rect class="nl" x="26" y="114" width="18" height="4" rx="2"/><rect class="nl" x="26" y="122" width="14" height="3" rx="1.5"/></g>
+          <circle class="bot" cx="35" cy="33" r="7"/>
+        </svg>
+        <h3>Rastrear</h3>
+        <p>Un programa de Google, llamado rastreador, salta de enlace en enlace y descubre páginas nuevas o actualizadas. Si nadie enlaza a tu página, le cuesta llegar.</p>
+      </div>
+      <div class="p3">
+        <svg class="dg idx" viewBox="0 0 240 160" aria-hidden="true">
+          <g><rect class="drw" x="18" y="40" width="50" height="64" rx="6"/><rect class="ttl" x="27" y="51" width="28" height="5" rx="2.5"/><rect class="txt" x="27" y="62" width="32" height="4" rx="2"/><rect class="txt" x="27" y="71" width="26" height="4" rx="2"/><rect class="txt" x="27" y="80" width="30" height="4" rx="2"/></g>
+          <path class="e" d="M78 72h40" stroke-dasharray="3 5"/>
+          <rect class="cab" x="150" y="24" width="72" height="116" rx="6"/>
+          <rect class="drw" x="156" y="30" width="60" height="32" rx="4"/><rect class="nl" x="177" y="43" width="18" height="5" rx="2.5"/>
+          <rect class="drw" x="142" y="66" width="60" height="32" rx="4"/><rect class="nl" x="163" y="79" width="18" height="5" rx="2.5"/>
+          <rect class="drw" x="156" y="102" width="60" height="32" rx="4"/><rect class="nl" x="177" y="115" width="18" height="5" rx="2.5"/>
+          <g class="doc"><rect class="drw" x="18" y="40" width="50" height="64" rx="6"/><rect class="ttl" x="27" y="51" width="28" height="5" rx="2.5"/><rect class="acc" x="27" y="62" width="32" height="4" rx="2"/></g>
+          <g class="doc" style="animation-delay:1.5s"><rect class="drw" x="18" y="40" width="50" height="64" rx="6"/><rect class="ttl" x="27" y="51" width="28" height="5" rx="2.5"/><rect class="acc" x="27" y="62" width="32" height="4" rx="2"/></g>
+          <g class="doc" style="animation-delay:3s"><rect class="drw" x="18" y="40" width="50" height="64" rx="6"/><rect class="ttl" x="27" y="51" width="28" height="5" rx="2.5"/><rect class="acc" x="27" y="62" width="32" height="4" rx="2"/></g>
+        </svg>
+        <h3>Indexar</h3>
+        <p>Después lee cada página, entiende de qué trata y la guarda en su índice, un archivo gigante. Si una página no está en el índice, no puede aparecer en los resultados.</p>
+      </div>
+      <div class="p3">
+        <svg class="dg rank" viewBox="0 0 240 160" aria-hidden="true">
+          <rect class="drw" x="20" y="8" width="200" height="26" rx="13"/><circle class="e" cx="38" cy="21" r="5"/><path class="e" d="m42 25 4 4"/><rect class="nl" x="54" y="18" width="86" height="6" rx="3"/>
+          <g class="b1"><rect class="bar" x="20" y="84" width="200" height="28" rx="6"/><circle class="nl" cx="36" cy="98" r="6"/><rect class="ttl" x="50" y="91" width="110" height="6" rx="3"/><rect class="txt" x="50" y="101" width="140" height="4" rx="2"/></g>
+          <g class="b2"><rect class="bar" x="20" y="120" width="200" height="28" rx="6"/><circle class="nl" cx="36" cy="134" r="6"/><rect class="ttl" x="50" y="127" width="96" height="6" rx="3"/><rect class="txt" x="50" y="137" width="128" height="4" rx="2"/></g>
+          <g class="b3"><rect class="bar-me" x="20" y="48" width="200" height="28" rx="6"/><circle class="acc" cx="36" cy="62" r="6"/><rect class="ttl" x="50" y="55" width="120" height="6" rx="3"/><rect class="txt" x="50" y="65" width="150" height="4" rx="2"/></g>
+        </svg>
+        <h3>Clasificar</h3>
+        <p>Cuando alguien busca, Google ordena en un instante las páginas de su índice según cuánto le sirven a esa persona: si responden bien, si son fiables, si cargan rápido.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<h2>Cómo funciona Google en 3 pasos</h2>
-<div class="pasos3">
-  <div class="card"><div class="big">1</div><h3>Rastrear</h3><p>Un programa (Googlebot) recorre internet saltando de enlace en enlace y descubre páginas nuevas o actualizadas.</p></div>
-  <div class="card"><div class="big">2</div><h3>Indexar</h3><p>Google lee cada página, entiende de qué trata y la guarda en su índice, una base de datos enorme.</p></div>
-  <div class="card"><div class="big">3</div><h3>Clasificar</h3><p>Cuando alguien busca, ordena las páginas del índice según cuánto responden a esa búsqueda, su calidad y su reputación.</p></div>
-</div>
-<div class="callout ejemplo"><span class="etq">Ejemplo</span>
-<p>Publicas una página llamada «Cómo bañar a un perro que odia el agua». Si ninguna otra página tuya la enlaza y no está en tu sitemap, Google puede tardar semanas en encontrarla (paso 1). Si la encuentra pero el texto es pobre, puede decidir no guardarla (paso 2). Y si la guarda, competirá con cientos de páginas sobre lo mismo (paso 3). Cada lección de esta guía mejora uno de esos tres pasos.</p></div>
+<section class="band" id="lecciones">
+  <div class="in">
+    <div class="band-h"><h2>Las {{n.lessons}} lecciones</h2><p>De la primera búsqueda a medir resultados. Puedes leerlas en orden o saltar a lo que necesites: cada una se entiende sola.</p></div>
+    <div class="lx-top"><div class="meter" data-prog-meter><i></i></div><span><b data-prog-n>0</b> de {{n.lessons}} completadas · tu progreso se guarda en este navegador</span></div>
+    <!--LESSON_INDEX-->
+  </div>
+</section>
 
-<h2>Por qué te conviene, aunque no seas técnico</h2>
-<ul>
-  <li><strong>Visitas que no se apagan.</strong> Un anuncio deja de traer clientes cuando dejas de pagar. Una página bien posicionada puede traer visitas durante años.</li>
-  <li><strong>Gente que ya quiere lo que ofreces.</strong> Quien busca «veterinaria abierta ahora cerca» no necesita que lo convenzas: necesita encontrarte.</li>
-  <li><strong>Confianza.</strong> Mucha gente confía más en los resultados orgánicos que en los anuncios.</li>
-  <li><strong>Lo puedes hacer tú.</strong> El 80 % del SEO es entender a tu público y escribir bien. La parte técnica básica se configura una vez.</li>
-</ul>
-<div class="callout ojo"><span class="etq">Expectativas reales</span>
-<p>El SEO es lento. Una web nueva suele tardar entre <strong>3 y 6 meses</strong> en recibir tráfico estable, y más si el tema es muy competido. Por eso conviene empezar cuanto antes y medir con paciencia.</p></div>
+<section class="band b-panel" id="herramientas">
+  <div class="in">
+    <div class="band-h"><h2>Un laboratorio para practicar</h2><p>{{n.tools}} herramientas que funcionan en tu navegador. No hace falta registrarse y lo que escribes no se envía a ningún servidor.</p></div>
+    <!--TOOLS_GRID-->
+  </div>
+</section>
 
-<h2>Los 3 personajes que te acompañan</h2>
-<p>Para que todo sea concreto, cada lección termina con lo que harían estas tres personas (ficticias) en su proyecto. Elige la que más se parezca a ti.</p>
-<div class="personas">
-  <div class="persona"><div class="avatar">🐾</div><h3>Ana</h3><p class="rol"><strong>Negocio local</strong></p><p>Tiene una veterinaria de barrio en Rosario. Quiere que la encuentren quienes buscan «veterinaria cerca» o «vacunas para gatos».</p></div>
-  <div class="persona"><div class="avatar">☕</div><h3>Martín</h3><p class="rol"><strong>Blog de afiliados</strong></p><p>Escribe comparativas de cafeteras y gana una comisión cuando alguien compra a través de sus enlaces.</p></div>
-  <div class="persona"><div class="avatar">🕯️</div><h3>Sofía</h3><p class="rol"><strong>Tienda online</strong></p><p>Vende velas artesanales en su propia tienda y quiere dejar de depender solo de Instagram.</p></div>
-</div>
+<section class="band" id="casos">
+  <div class="in">
+    <div class="band-h"><h2>Tres casos que te acompañan en toda la guía</h2><p>Cada lección muestra cómo aplicaría lo aprendido un negocio de barrio, una web de recomendaciones y una tienda online.</p></div>
+    <div class="pers3">
+      <div class="pr"><div class="pr-a">{{p:ana}}</div><h3>Ana</h3><p class="rol">Veterinaria en Rosario</p><p>Quiere que la encuentren quienes buscan «veterinaria cerca» o «vacunas para gatos». Su terreno es el SEO local: la ficha de Google, las reseñas y una web clara.</p></div>
+      <div class="pr"><div class="pr-a">{{p:martin}}</div><h3>Martín</h3><p class="rol">Web de afiliados sobre cafeteras</p><p>Escribe guías y comparativas en cafeterasencasa.com y cobra una comisión cuando alguien compra desde sus enlaces. Vive de la intención comercial.</p></div>
+      <div class="pr"><div class="pr-a">{{p:sofia}}</div><h3>Sofía</h3><p class="rol">Tienda online de velas</p><p>Vende velas de soja en velasdelsur.com. Necesita que sus categorías y productos aparezcan cuando alguien ya decidió comprar.</p></div>
+    </div>
+    <p class="nota">Ana, Martín y Sofía son personajes ficticios, igual que sus webs y sus cifras.</p>
+  </div>
+</section>
 
-<h2>El mapa de la guía</h2>
-<p>Puedes leerla en orden o saltar a lo que necesites. Cada lección dura menos de 15 minutos.</p>
-<!--LESSON_GRID-->
+<section class="band b-slate" id="plan">
+  <div class="cta-g">
+    <div>
+      <h2>¿No sabes por dónde empezar? Sigue el plan de 90 días</h2>
+      <p>Un calendario semana a semana para un negocio local, un blog o una tienda online. Marca las tareas a medida que las haces y tu avance queda guardado.</p>
+      <a class="btn" href="{{base}}plan-90-dias/"><span>Ver el plan</span>{{i:arrowR}}</a>
+    </div>
+    <div class="weeks">
+      <div class="wk"><b>Días 1 a 30</b><span>Entender qué busca tu público, ordenar la web y dejar lo técnico en regla.</span></div>
+      <div class="wk"><b>Días 31 a 60</b><span>Publicar o mejorar las páginas clave y escribir títulos que consigan clics.</span></div>
+      <div class="wk"><b>Días 61 a 90</b><span>Ganar reseñas y enlaces, medir con Search Console y ajustar.</span></div>
+    </div>
+  </div>
+</section>
 
-<h2>Lo que el SEO no es</h2>
-<div class="ad-grid">
-  <div class="mal"><p class="tit">Mitos</p><ul><li>«Se trata de repetir la palabra clave muchas veces».</li><li>«Si le pagas a Google, te sube».</li><li>«Hay un truco secreto que funciona en una semana».</li><li>«Una vez arriba, ya no hay que hacer nada».</li></ul></div>
-  <div class="bien"><p class="tit">Realidad</p><ul><li>Se trata de responder mejor que nadie a lo que busca la gente.</li><li>Los resultados orgánicos no se compran; los anuncios son otra cosa.</li><li>Los atajos suelen terminar en penalizaciones.</li><li>Es un trabajo continuo: medir, mejorar y actualizar.</li></ul></div>
-</div>
+<section class="band" id="mitos">
+  <div class="in">
+    <div class="band-h"><h2>Mitos que conviene olvidar</h2><p>El SEO arrastra mucha leyenda. Estas son las ideas más repetidas, y lo que pasa en realidad.</p></div>
+    <div class="mitos">
+      <div>
+        <div class="mitos-h"><span>Mito</span><span>Lo que pasa en realidad</span></div>
+        <div class="mito"><p>Hay que repetir la palabra clave muchas veces.</p><p>Google entiende sinónimos y temas. Repetir de más se llama <em>keyword stuffing</em> y resta.</p></div>
+        <div class="mito"><p>Si le pagas a Google, te sube en los resultados.</p><p>Los anuncios son un espacio aparte. Los resultados orgánicos no se compran.</p></div>
+        <div class="mito"><p>Hay un truco que funciona en una semana.</p><p>Una web nueva suele tardar meses. Los atajos terminan en penalizaciones.</p></div>
+        <div class="mito"><p>Una vez arriba, ya no hay que hacer nada.</p><p>La competencia publica y Google cambia. Hay que medir y actualizar.</p></div>
+      </div>
+      <div>
+        <div class="mitos-h dup"><span>Mito</span><span>Lo que pasa en realidad</span></div>
+        <div class="mito"><p>Cuantas más palabras, mejor posición.</p><p>La longitud ideal es la que responde completo. El relleno espanta a los lectores.</p></div>
+        <div class="mito"><p>Los «me gusta» en redes te suben en Google.</p><p>Las redes ayudan a que te conozcan, pero no son un factor directo de posicionamiento.</p></div>
+        <div class="mito"><p>Con la inteligencia artificial, el SEO murió.</p><p>Los resúmenes con IA citan páginas web. Ser la mejor fuente sigue contando.</p></div>
+        <div class="mito"><p>Hay que publicar todos los días.</p><p>Vale más una página excelente que diez flojas sobre lo mismo.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<h2>Preguntas frecuentes</h2>
-<details><summary>¿Necesito saber programar?</summary><div><p>No. Con WordPress, Wix, Shopify o Tiendanube puedes hacer casi todo desde el panel. Saber un poco de HTML ayuda, pero no es obligatorio.</p></div></details>
-<details><summary>¿Cuánto cuesta?</summary><div><p>Lo mínimo es un dominio y un hosting (o una plataforma de tienda). Las herramientas esenciales (Google Search Console, Google Analytics, PageSpeed Insights, el Planificador de palabras clave) son gratuitas. Las herramientas pagas como Ahrefs o Semrush ayudan, pero puedes empezar sin ellas.</p></div></details>
-<details><summary>¿Sirve si tengo un negocio físico?</summary><div><p>Sí, y mucho. El SEO local (tu ficha de Google Business Profile, reseñas y una web clara) es de lo más rentable que puede hacer un comercio de barrio.</p></div></details>
-<details><summary>¿La inteligencia artificial mató al SEO?</summary><div><p>No, pero lo cambió. Los resúmenes con IA de Google y los buscadores tipo ChatGPT siguen usando páginas web como fuente. Te lo explicamos en la lección <a href="seo-e-ia/">SEO en la era de la IA</a>.</p></div></details>
+<section class="band b-rule" id="preguntas">
+  <div class="in faq-g">
+    <div><h2>Preguntas frecuentes</h2><p class="faq-n">Lo que casi todo el mundo pregunta antes de empezar. ¿Te queda otra duda? Prueba el buscador con <kbd>Ctrl</kbd> <kbd>K</kbd>.</p></div>
+    <div class="faq">
+    <details><summary>¿Necesito saber programar?</summary><div><p>No. Con WordPress, Wix, Shopify o Tiendanube puedes hacer casi todo desde el panel. Saber un poco de HTML ayuda, pero no es obligatorio.</p></div></details>
+    <details><summary>¿Cuánto tarda en dar resultados?</summary><div><p>Depende de la competencia y de cuánto trabajo le dediques. Una web nueva suele empezar a recibir visitas constantes entre los 3 y los 6 meses. Un negocio local con buena ficha de Google puede notar cambios antes.</p></div></details>
+    <details><summary>¿Cuánto cuesta?</summary><div><p>Lo mínimo es un dominio y un hosting, o una plataforma de tienda. Las herramientas esenciales son gratuitas: Google Search Console, Google Analytics, PageSpeed Insights y el Planificador de palabras clave. Las herramientas pagas como Ahrefs o Semrush ayudan, pero puedes empezar sin ellas.</p></div></details>
+    <details><summary>¿Sirve si tengo un negocio físico?</summary><div><p>Sí, y mucho. El SEO local (tu ficha de Google Business Profile, las reseñas y una web clara) es de lo más rentable que puede hacer un comercio de barrio. Tienes una lección entera: <a href="{{base}}seo-local/">SEO local</a>.</p></div></details>
+    <details><summary>¿La inteligencia artificial mató al SEO?</summary><div><p>No, pero lo cambió. Los resúmenes con IA de Google y los buscadores como ChatGPT siguen usando páginas web como fuente. Te lo explicamos en <a href="{{base}}seo-e-ia/">SEO en la era de la IA</a>.</p></div></details>
+    <details><summary>¿Puedo hacerlo solo o necesito una agencia?</summary><div><p>Para una web pequeña o un negocio local, puedes hacerlo tú con esta guía y unas horas por semana. Una agencia o un consultor tiene sentido cuando la web es grande, hay mucho en juego o quieres ir más rápido. Con lo que aprendas aquí sabrás evaluar si hacen un buen trabajo.</p></div></details>
+    </div>
+  </div>
+</section>

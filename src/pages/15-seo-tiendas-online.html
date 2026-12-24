@@ -1,0 +1,80 @@
+<!--{"slug":"seo-tiendas-online","nav":"SEO para tiendas","group":"Especialidades","icon":"cart","level":"Intermedio","h1":"SEO para tiendas online","title":"SEO para tiendas online: categorías, productos y filtros","description":"Cómo posicionar una tienda online: categorías que venden, fichas de producto únicas, filtros sin duplicados, productos agotados y datos estructurados.","summary":"Categorías, fichas de producto, filtros y productos agotados."}-->
+<h1>SEO para tiendas online</h1>
+<p class="lead">Una tienda tiene problemas que un blog no tiene: cientos de productos parecidos, filtros que multiplican las URLs, productos que se agotan. La buena noticia es que con unas pocas reglas claras se ordena casi todo.</p>
+
+<h2>Cada página, para su búsqueda</h2>
+<p>El error más común es querer posicionar todo con la portada. En una tienda, cada tipo de página tiene su papel:</p>
+<div class="tabla-wrap"><table>
+  <thead><tr><th>Página</th><th>Qué búsquedas atrae</th><th>Ejemplo en la tienda de Sofía</th></tr></thead>
+  <tbody>
+    <tr><td>Portada</td><td>Tu marca</td><td>«velas del sur»</td></tr>
+    <tr><td>Categoría</td><td>Búsquedas amplias de compra</td><td>«velas aromáticas», «velas de soja»</td></tr>
+    <tr><td>Producto</td><td>Búsquedas muy concretas</td><td>«vela de soja lavanda 200 g»</td></tr>
+    <tr><td>Blog o guías</td><td>Dudas antes de comprar</td><td>«velas de soja o parafina: cuál dura más»</td></tr>
+  </tbody>
+</table></div>
+<p>Las categorías suelen ser las páginas más valiosas de una tienda: apuntan a búsquedas con mucho volumen y clara intención de compra. Trátalas como páginas de verdad, no como simples listados.</p>
+
+<h2>Categorías que posicionan</h2>
+<ul>
+  <li><strong>Un H1 con la búsqueda principal</strong>: «Velas aromáticas», no «Productos» ni «Colección otoño».</li>
+  <li><strong>Un texto breve arriba</strong>, de dos o tres líneas, que ayude a elegir. Si tienes más que decir, ponlo debajo de los productos.</li>
+  <li><strong>Enlaces a subcategorías</strong> («Velas de soja», «Velas para regalar») y desde las guías del blog hacia la categoría.</li>
+  <li><strong>Título y descripción propios</strong>, pensados para el clic, como en cualquier otra página.</li>
+</ul>
+
+<h2>Fichas de producto que venden (y posicionan)</h2>
+<p>Si copias la descripción del fabricante, tu ficha es igual a la de otras cien tiendas. Google mostrará una sola, y casi nunca será la tuya.</p>
+<div class="ad-grid">
+  <div class="mal"><p class="tit">Descripción copiada</p><p>«Vela aromática de alta calidad. Ideal para cualquier ambiente. Producto importado.»</p></div>
+  <div class="bien"><p class="tit">Descripción propia</p><p>«Cera de soja y mecha de algodón: no deja hollín. Dura unas 40 horas. Lavanda suave, para el dormitorio. Frasco de vidrio reutilizable de 200 g.»</p></div>
+</div>
+<p>Una buena ficha responde las preguntas que haría alguien en la tienda física: de qué está hecho, cuánto dura, qué medidas tiene, cuánto tarda el envío y cómo se cambia. Suma fotos propias desde varios ángulos (con un texto alternativo que las describa), reseñas reales y el precio siempre visible.</p>
+
+<h2>Filtros y variantes sin contenido duplicado</h2>
+<p>Los filtros son cómodos para comprar, pero cada combinación crea una URL nueva: <code>/velas?color=blanco&amp;orden=precio&amp;pagina=3</code>. Con veinte filtros salen miles de páginas casi iguales, y Google pierde tiempo rastreándolas en vez de visitar tus productos.</p>
+<div class="tabla-wrap"><table>
+  <thead><tr><th>Tipo de URL</th><th>Qué hacer</th></tr></thead>
+  <tbody>
+    <tr><td>Orden («más baratos primero») y vistas</td><td>Canonical hacia la categoría sin parámetros.</td></tr>
+    <tr><td>Filtros sin búsquedas reales («color: beige + precio: 5.000 a 8.000»)</td><td>Que no se indexen: noindex o bloqueo en robots.txt.</td></tr>
+    <tr><td>Filtros que la gente sí busca («velas de soja»)</td><td>Conviértelos en una categoría o subcategoría propia, con su URL limpia, su H1 y su texto.</td></tr>
+    <tr><td>Variantes de un producto (aromas, talles, colores)</td><td>Una sola URL con selector, o una canonical hacia el producto principal.</td></tr>
+  </tbody>
+</table></div>
+<p>Si dudas con un caso concreto, este árbol te guía según lo que necesitas:</p>
+<!--TOOL:arbol-->
+
+<h2>Productos agotados o descatalogados</h2>
+<p>Borrar una ficha que ya tenía visitas y enlaces es tirar el trabajo acumulado. Decide según el caso:</p>
+<div class="tabla-wrap"><table>
+  <thead><tr><th>Situación</th><th>Qué hacer</th></tr></thead>
+  <tbody>
+    <tr><td>Agotado, pero vuelve</td><td>Deja la página activa, marca «Sin stock», ofrece un aviso de reposición y productos parecidos.</td></tr>
+    <tr><td>No vuelve, pero hay un reemplazo</td><td>Redirección 301 hacia el modelo nuevo o el más parecido.</td></tr>
+    <tr><td>No vuelve y no hay nada parecido</td><td>Deja que devuelva un 404 o un 410. Redirigir todo a la portada confunde a Google y al cliente.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Datos estructurados y listados gratuitos</h2>
+<p>Los datos estructurados de producto permiten que Google muestre el precio, la disponibilidad y las estrellas debajo de tu resultado. Además, si subes tus productos a <strong>Google Merchant Center</strong>, pueden aparecer gratis en la pestaña Shopping. Tiendanube, Shopify y WooCommerce tienen integraciones que lo hacen casi solo.</p>
+<!--TOOL:schema:producto-->
+
+<h2>Velocidad, imágenes y paginación</h2>
+<ul>
+  <li><strong>Imágenes livianas</strong>: formato WebP, con su ancho y alto indicados para que la página no salte mientras carga.</li>
+  <li><strong>Pocas aplicaciones y plugins.</strong> Cada pop-up, chat o contador suma peso. Quita los que no usas.</li>
+  <li><strong>Paginación con enlaces normales</strong> (página 2, 3…) que Google pueda seguir. No pongas noindex en la página 2: ahí también hay productos que tienen que descubrirse.</li>
+</ul>
+
+<div class="callout ejemplo"><span class="etq">Ejemplo</span>
+<p>Sofía tenía 1.900 URLs indexadas con solo 60 productos: cada combinación de filtros generaba una página. Puso una canonical en las URLs de orden, sacó del índice los filtros sin demanda y convirtió «velas de soja» en una categoría propia con un texto útil. En dos meses esa categoría pasó del puesto 24 al 6.</p></div>
+<p class="fuente">Caso ficticio con fines didácticos.</p>
+
+<div class="resumen"><h2>Resumen</h2><ul>
+  <li>Las categorías atacan las búsquedas amplias de compra; los productos, las búsquedas concretas.</li>
+  <li>Escribe descripciones propias: la del fabricante la tienen todas las tiendas.</li>
+  <li>Controla los filtros: canonical para el orden, fuera del índice lo que nadie busca y categoría propia para lo que sí se busca.</li>
+  <li>Un producto agotado no se borra: se mantiene, se redirige o se deja en 404 según el caso.</li>
+  <li>Datos estructurados y Merchant Center te dan más espacio en Google sin pagar.</li>
+</ul></div>

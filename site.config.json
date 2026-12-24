@@ -1,7 +1,14 @@
 {
   "siteName": "SEO para todos",
-  "tagline": "Guía práctica de SEO en español, con ejemplos y casos reales",
+  "tagline": "Guía práctica de SEO en español, con ejemplos, casos reales y herramientas para practicar",
   "baseUrl": "https://nicolasdmo.github.io/seo-para-todos/",
   "lang": "es",
-  "groups": ["Empezar", "Fundamentos", "Construir tu web", "Crecer y medir", "Herramientas"]
+  "groups": [
+    { "name": "Empezar", "desc": "Qué es el SEO y por dónde arrancar." },
+    { "name": "Fundamentos", "desc": "Entender qué busca la gente antes de escribir una línea." },
+    { "name": "Construir tu web", "desc": "Dominio, estructura, contenido y la parte técnica." },
+    { "name": "Crecer y medir", "desc": "Reputación, ingresos, datos y buscadores con IA." },
+    { "name": "Especialidades", "desc": "Negocios locales, tiendas, auditorías y caídas de tráfico." },
+    { "name": "Herramientas", "desc": "Laboratorio, checklist y glosario." }
+  ]
 }

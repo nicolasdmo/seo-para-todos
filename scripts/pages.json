@@ -1,0 +1,149 @@
+[
+ {
+  "slug": "inicio",
+  "title": "Inicio",
+  "group": "Empezar",
+  "lesson": null,
+  "total": 16
+ },
+ {
+  "slug": "plan-90-dias",
+  "title": "Plan de 90 días",
+  "group": "Empezar",
+  "lesson": null,
+  "total": 16
+ },
+ {
+  "slug": "intencion-de-busqueda",
+  "title": "Intención de búsqueda: dale a Google lo que la gente quiere",
+  "group": "Fundamentos",
+  "lesson": 1,
+  "total": 16
+ },
+ {
+  "slug": "palabras-clave",
+  "title": "Palabras clave: descubre qué busca tu público",
+  "group": "Fundamentos",
+  "lesson": 2,
+  "total": 16
+ },
+ {
+  "slug": "elegir-tema-y-nicho",
+  "title": "Elegir el tema de tu web y validarlo antes de invertir",
+  "group": "Fundamentos",
+  "lesson": 3,
+  "total": 16
+ },
+ {
+  "slug": "dominio-hosting-wordpress",
+  "title": "Dominio, hosting y WordPress bien configurados desde el día 1",
+  "group": "Construir tu web",
+  "lesson": 4,
+  "total": 16
+ },
+ {
+  "slug": "arquitectura-web",
+  "title": "Arquitectura web: cómo ordenar tus páginas para Google y para las personas",
+  "group": "Construir tu web",
+  "lesson": 5,
+  "total": 16
+ },
+ {
+  "slug": "redaccion-seo",
+  "title": "Escribir contenido que posiciona (y que la gente sí lee)",
+  "group": "Construir tu web",
+  "lesson": 6,
+  "total": 16
+ },
+ {
+  "slug": "titulos-y-meta-descripciones",
+  "title": "Títulos y descripciones que consiguen clics",
+  "group": "Construir tu web",
+  "lesson": 7,
+  "total": 16
+ },
+ {
+  "slug": "seo-tecnico",
+  "title": "SEO técnico sin miedo: indexación, velocidad y datos estructurados",
+  "group": "Construir tu web",
+  "lesson": 8,
+  "total": 16
+ },
+ {
+  "slug": "enlaces-link-building",
+  "title": "Enlaces: cómo construir la reputación de tu web sin arriesgarte",
+  "group": "Crecer y medir",
+  "lesson": 9,
+  "total": 16
+ },
+ {
+  "slug": "monetizacion",
+  "title": "Ganar dinero con una web: afiliados, publicidad y más",
+  "group": "Crecer y medir",
+  "lesson": 10,
+  "total": 16
+ },
+ {
+  "slug": "search-console",
+  "title": "Medir y mejorar con Search Console (y resolver canibalizaciones)",
+  "group": "Crecer y medir",
+  "lesson": 11,
+  "total": 16
+ },
+ {
+  "slug": "seo-e-ia",
+  "title": "SEO en la era de la IA: cómo aparecer en AI Overviews y buscadores con IA",
+  "group": "Crecer y medir",
+  "lesson": 12,
+  "total": 16
+ },
+ {
+  "slug": "seo-local",
+  "title": "SEO local: aparece cuando te buscan cerca",
+  "group": "Especialidades",
+  "lesson": 13,
+  "total": 16
+ },
+ {
+  "slug": "seo-tiendas-online",
+  "title": "SEO para tiendas online",
+  "group": "Especialidades",
+  "lesson": 14,
+  "total": 16
+ },
+ {
+  "slug": "auditoria-seo",
+  "title": "Auditoría SEO: revisa tu web en una tarde",
+  "group": "Especialidades",
+  "lesson": 15,
+  "total": 16
+ },
+ {
+  "slug": "actualizaciones-y-penalizaciones",
+  "title": "Actualizaciones de Google y penalizaciones",
+  "group": "Especialidades",
+  "lesson": 16,
+  "total": 16
+ },
+ {
+  "slug": "laboratorio",
+  "title": "Laboratorio SEO",
+  "group": "Herramientas",
+  "lesson": null,
+  "total": 16
+ },
+ {
+  "slug": "checklist",
+  "title": "Checklist SEO interactiva",
+  "group": "Herramientas",
+  "lesson": null,
+  "total": 16
+ },
+ {
+  "slug": "glosario",
+  "title": "Glosario SEO: los términos explicados en una frase",
+  "group": "Herramientas",
+  "lesson": null,
+  "total": 16
+ }
+]

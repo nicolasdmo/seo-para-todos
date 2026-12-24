@@ -1,0 +1,93 @@
+<!--{"slug":"auditoria-seo","nav":"Auditoría SEO","group":"Especialidades","icon":"audit","level":"Intermedio","h1":"Auditoría SEO: revisa tu web en una tarde","title":"Auditoría SEO paso a paso: revisa tu web en una tarde","description":"Una auditoría SEO en seis pasos con herramientas gratis: indexación, rastreo, velocidad, contenido, enlaces y una matriz para decidir qué arreglar primero.","summary":"Revisa tu web en seis pasos y decide qué arreglar primero."}-->
+<h1>Auditoría SEO: revisa tu web en una tarde</h1>
+<p class="lead">Una auditoría es una revisión ordenada para encontrar lo que frena a tu web. No hace falta pagar herramientas caras: con cuatro gratuitas y esta guía puedes hacer la primera en una tarde.</p>
+
+<h2>Lo que vas a necesitar</h2>
+<div class="cards">
+  <div class="card"><span class="big">{{i:chart}}</span><h4>Google Search Console</h4><p>Cómo te ve Google: qué páginas indexa, con qué búsquedas apareces y qué errores encuentra.</p></div>
+  <div class="card"><span class="big">{{i:scan}}</span><h4>Screaming Frog</h4><p>Un programa que recorre tu web como lo haría Google. Gratis hasta 500 URLs.</p></div>
+  <div class="card"><span class="big">{{i:bolt}}</span><h4>PageSpeed Insights</h4><p>Mide la velocidad real en móvil y en computadora, con los Core Web Vitals.</p></div>
+  <div class="card"><span class="big">{{i:listcheck}}</span><h4>Una hoja de cálculo</h4><p>Para anotar cada problema, dónde está y qué tan grave es. Sin lista no hay auditoría.</p></div>
+</div>
+
+<h2>Paso 1: ¿Google ve tus páginas?</h2>
+<p>Abre el informe <strong>Páginas</strong> de Search Console. Muestra cuántas páginas están indexadas y por qué otras no lo están. Estos son los motivos que más vas a ver:</p>
+<div class="tabla-wrap"><table>
+  <thead><tr><th>Estado en Search Console</th><th>Qué significa</th><th>Qué hacer</th></tr></thead>
+  <tbody>
+    <tr><td>Excluida por la etiqueta «noindex»</td><td>Tú le pediste a Google que no la muestre.</td><td>Si es una página importante, quita el noindex. Pasa más de lo que crees.</td></tr>
+    <tr><td>Rastreada: actualmente sin indexar</td><td>Google la visitó y decidió no incluirla.</td><td>Suele ser contenido flojo o repetido. Mejóralo, fusiónalo o elimínalo.</td></tr>
+    <tr><td>Descubierta: actualmente sin indexar</td><td>Google sabe que existe, pero todavía no la visitó.</td><td>Enlázala desde páginas importantes de tu web e inclúyela en el sitemap.</td></tr>
+    <tr><td>Página alternativa con etiqueta canónica adecuada</td><td>Es un duplicado que apunta bien a la principal.</td><td>Nada: es lo esperado.</td></tr>
+    <tr><td>No se ha encontrado (404)</td><td>La URL ya no existe.</td><td>Si tenía visitas o enlaces, redirígela a la página más parecida.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Paso 2: rastrea tu web como lo hace Google</h2>
+<p>Pon la dirección de tu web en Screaming Frog y deja que la recorra. Después revisa estas pestañas:</p>
+<ul>
+  <li><strong>Códigos de respuesta:</strong> errores 404 enlazados desde tu propia web y redirecciones en cadena (A lleva a B, que lleva a C).</li>
+  <li><strong>Títulos y descripciones:</strong> vacíos, duplicados o demasiado largos.</li>
+  <li><strong>Encabezados:</strong> páginas sin H1, con dos H1 o con un H1 que no tiene nada que ver con el título.</li>
+  <li><strong>Imágenes:</strong> las que pesan más de 200 KB y las que no tienen texto alternativo.</li>
+  <li><strong>Páginas huérfanas:</strong> las que están en el sitemap pero ninguna otra página enlaza.</li>
+</ul>
+
+<h2>Paso 3: velocidad y móvil</h2>
+<p>Mira el informe <strong>Métricas web principales</strong> de Search Console: agrupa tus páginas en buenas, mejorables y malas según datos reales de visitantes. Después analiza tus tres páginas más visitadas en PageSpeed Insights. Los culpables habituales son imágenes enormes, demasiados plugins y anuncios o banners que empujan el contenido mientras carga.</p>
+<p>Para entender qué mide cada métrica, prueba la demostración en cámara lenta del <a href="{{base}}laboratorio/#cls">laboratorio</a>.</p>
+
+<h2>Paso 4: contenido</h2>
+<p>La parte que ninguna herramienta hace sola. Revisa tus páginas con más impresiones y pregúntate:</p>
+<ul>
+  <li>¿Responde a la intención de búsqueda? Compárala con los tres primeros resultados de Google.</li>
+  <li>¿Tiene datos desactualizados, como precios, años o enlaces rotos?</li>
+  <li>¿Hay dos páginas tuyas que compiten por lo mismo? Revísalo con el <a href="{{base}}laboratorio/#canibal">asistente de canibalización</a>.</li>
+  <li>¿Hay páginas muy flojas que no aportan nada? Mejóralas, fusiónalas o elimínalas.</li>
+</ul>
+
+<h3>Los errores que más se repiten</h3>
+<p>Son los fallos que más aparecen al revisar webs reales. Marca los que ya comprobaste: tu progreso se guarda en este navegador.</p>
+<div data-checklist="auditoria-errores" data-unit="errores" data-done="comprobados">
+  <div class="progreso"><p><span data-cl-txt></span><button type="button" class="btn btn-s" data-cl-reset>{{i:undo}}Desmarcar todo</button></p><div class="meter" data-cl-meter><i></i></div></div>
+  <ul class="check-list">
+    <li><label><input type="checkbox" id="au01"><span><span>Ningún título lleva símbolos pegados a la palabra clave</span><small>Del tipo «➤Velas aromáticas»: no ayudan y se ven a spam.</small></span></label></li>
+    <li><label><input type="checkbox" id="au02"><span><span>La palabra clave no se repite en el título ni en todos los H2</span><small>Una vez, bien puesta, alcanza.</small></span></label></li>
+    <li><label><input type="checkbox" id="au03"><span><span>Las descripciones están escritas a mano e invitan al clic</span><small>Nada de «Todo lo que debes saber sobre…» ni textos automáticos.</small></span></label></li>
+    <li><label><input type="checkbox" id="au04"><span><span>Cada página tiene un solo H1, y es sobre su tema</span><small>Revisa que el tema o el logo no agreguen un segundo H1.</small></span></label></li>
+    <li><label><input type="checkbox" id="au05"><span><span>No hay H2 basura del tema o de los plugins</span><small>Como «Navegación de entradas» o «Deja un comentario».</small></span></label></li>
+    <li><label><input type="checkbox" id="au06"><span><span>Las URLs no tienen errores de tipeo</span><small>El autoguardado a veces deja slugs como «autoblace» en vez de «autoclave».</small></span></label></li>
+    <li><label><input type="checkbox" id="au07"><span><span>Las imágenes son relevantes, nítidas y tienen un texto alternativo útil</span><small>«Vela de soja encendida en un frasco» y no «imagen1» ni «utensilios».</small></span></label></li>
+    <li><label><input type="checkbox" id="au08"><span><span>No hay un hueco en blanco enorme al abrir la página en el móvil</span><small>Lo primero que se ve tiene que ser el contenido.</small></span></label></li>
+    <li><label><input type="checkbox" id="au09"><span><span>Los enlaces internos llevan a lo que prometen</span><small>Un enlace que dice «tienda» no puede llevar a un solo producto.</small></span></label></li>
+    <li><label><input type="checkbox" id="au10"><span><span>El primer párrafo habla del lector, no de tu web</span><small>Empieza por su problema, no por «En este artículo vamos a ver…».</small></span></label></li>
+    <li><label><input type="checkbox" id="au11"><span><span>No hay faltas de ortografía ni frases de relleno</span><small>Pásalas por el <a href="{{base}}laboratorio/#paja">detector de relleno</a>.</small></span></label></li>
+    <li><label><input type="checkbox" id="au12"><span><span>Cada H2 cumple lo que promete en su primera frase</span><small>Si el subtítulo pregunta «¿En qué consiste?», la respuesta va enseguida.</small></span></label></li>
+    <li><label><input type="checkbox" id="au13"><span><span>El año no aparece en todos los subtítulos</span><small>Una vez en el título alcanza; más parece spam.</small></span></label></li>
+    <li><label><input type="checkbox" id="au14"><span><span>La página se parece a lo que Google muestra arriba</span><small>Si el top 3 son guías, una página de producto no va a entrar, y al revés.</small></span></label></li>
+  </ul>
+</div>
+
+<h2>Paso 5: enlaces</h2>
+<p>Dentro de tu web, busca páginas importantes que reciban pocos enlaces internos y enlaces rotos. Fuera de tu web, el informe <strong>Enlaces</strong> de Search Console muestra qué sitios te enlazan y hacia qué páginas. Si ves enlaces raros de webs que no conoces, no te asustes: Google ignora la mayoría de esos enlaces basura y casi nunca hace falta desautorizarlos.</p>
+
+<h2>Paso 6: decide qué arreglar primero</h2>
+<p>Una auditoría suele encontrar decenas de problemas. Para no paralizarte, ubica cada uno según su impacto y el esfuerzo que lleva arreglarlo:</p>
+<div class="matriz">
+  <p class="mz-ax mz-y">Más impacto{{i:arrowR}}</p>
+  <div class="mz q1"><h4>Hazlo ya</h4><p>Mucho impacto, poco esfuerzo</p><ul><li>Quitar un noindex puesto por error</li><li>Reescribir títulos con CTR bajo</li><li>Redirigir páginas con enlaces que dan 404</li></ul></div>
+  <div class="mz q2"><h4>Planifícalo</h4><p>Mucho impacto, mucho esfuerzo</p><ul><li>Reorganizar categorías y silos</li><li>Reescribir las páginas que no responden a la intención</li></ul></div>
+  <div class="mz q3"><h4>Si te sobra tiempo</h4><p>Poco impacto, poco esfuerzo</p><ul><li>Completar textos alternativos</li><li>Acortar URLs nuevas</li></ul></div>
+  <div class="mz q4"><h4>Déjalo para después</h4><p>Poco impacto, mucho esfuerzo</p><ul><li>Cambiar todas las URLs viejas que ya funcionan</li><li>Perseguir el 100 en PageSpeed</li></ul></div>
+  <p class="mz-ax mz-x">Más esfuerzo{{i:arrowR}}</p>
+</div>
+<div class="callout tip"><span class="etq">Consejo</span>
+<p>Repite la auditoría cada tres a seis meses, y siempre después de un rediseño o una migración. La segunda vez tardas la mitad.</p></div>
+
+<div class="resumen"><h2>Resumen</h2><ul>
+  <li>Empieza por la indexación: si Google no ve una página, nada más importa.</li>
+  <li>Rastrea tu web con Screaming Frog para encontrar errores, duplicados y páginas huérfanas.</li>
+  <li>Mide la velocidad con datos reales y ataca primero las imágenes pesadas.</li>
+  <li>Revisa el contenido contra lo que Google ya muestra arriba.</li>
+  <li>Ordena los arreglos por impacto y esfuerzo, y empieza por los de mucho impacto y poco esfuerzo.</li>
+</ul></div>
